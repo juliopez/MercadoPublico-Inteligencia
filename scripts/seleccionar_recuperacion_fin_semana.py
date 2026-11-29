@@ -17,8 +17,8 @@ def seleccionar(ahora, dia, state, periodo):
     chile = ahora.astimezone(TZ)
     esperado = 5 if dia == "sabado" else 6
     # GitHub puede retrasar el schedule varias horas, incluso hasta el día siguiente.
-    # El disparador de 23:00 UTC corresponde a verano (UTC-3);
-    # el de 00:00 UTC corresponde a invierno (UTC-4).
+    # El disparador de 19:00 UTC corresponde a verano (UTC-3);
+    # el de 20:00 UTC corresponde a invierno (UTC-4).
     # Se valida la hora UTC prevista, NO la hora efectiva del runner.
     cron = os.getenv("MER_RECOVERY_SCHEDULE_CRON", "").strip()
     if cron:
@@ -26,14 +26,14 @@ def seleccionar(ahora, dia, state, periodo):
             hora_utc = int(cron.split()[1])
         except (IndexError, ValueError):
             return None
-        if hora_utc not in (0, 23):
+        if hora_utc not in (19, 20):
             return None
         candidatos = [chile.date() - dt.timedelta(days=i) for i in range(3)]
         fecha_programada = None
         for fecha_candidata in candidatos:
             if fecha_candidata.weekday() != esperado:
                 continue
-            prevista = dt.datetime.combine(fecha_candidata, dt.time(20), TZ)
+            prevista = dt.datetime.combine(fecha_candidata, dt.time(16), TZ)
             if prevista.astimezone(dt.timezone.utc).hour != hora_utc:
                 continue
             retraso = (ahora - prevista).total_seconds()
