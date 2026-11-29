@@ -1,5 +1,12 @@
 # Pendientes y riesgos operativos
 
+## 29/11/2026 — recuperación fin de semana a las 16:00
+
+Auditoría sábado: run 46220099818 inició domingo 00:22 por retraso del scheduler; seleccionó 02/11, cuatro lotes de 400 sin errores registrados, jornada incompleta, checkpoint conservado (límite anterior 14.400 s comprobado entre lotes). Catálogo 05:24: 31.222 procesos, 158.363 OC, 9.133 ofertas, 1.204 resultados; Pages 46242496889 verificó a las 05:28 en primer intento tras espera 30 s. Segundo disparo sábado omitido por selector. No certificar recuperación de Pages mediante reintentos sin incidente real.
+
+Cambio autorizado: selector d1918671 y workflows domingo fd1c49a4, sábado 25652713; ambos 16:00 America/Santiago (19:00 UTC verano, 20:00 UTC invierno, selector valida offset y tolera retrasos). Desde domingo 29/11. Presupuesto nominal 18.000 s desde primer paso del job, timeout 360 min (runner hospedado); reserva nominal de una hora para publicar. Antes de cada lote calcular capacidad hasta 400 según tiempo restante, estimación 12 s/detalle +120 s de sobrecarga, detener si no cabe un detalle. Es estimación, no límite duro de consultas; latencia API, listados, cuotas y Sheets pueden superar presupuesto. El script ya admite 1–400 y conserva cursor de página incompleta. Se mantienen 10 s de intervalo, máximo 12 lotes, checkpoint y grupo de concurrencia. No se garantiza más de 1.600 registros por ejecución; objetivo es aprovechar presupuesto sin iniciar lote completo que no cabe. No se modifican procesos de lunes a viernes. Pendiente ejecución natural domingo: comprobar horario efectivo, lote adaptable, checkpoint y publicación. GitHub puede retrasar schedule; no se disparó manualmente.
+
+
 ## 27/11/2026 — recurrencia de disponibilidad transitoria del artefacto Pages
 
 Run 46082016750/job 140783378577: carga exitosa 20:24:51.836, artefacto 15237394082 (320999505 bytes), API Actions disponible 20:24:52.275, deploy-pages encontró cero artefactos 20:24:52.632. Consulta posterior confirma artefacto existente y no expirado. La mitigación a06fbfde por consulta REST sola fue insuficiente; hipótesis de propagación inconsistente entre APIs, no causa interna confirmada. Run previo 46081915368 del mismo SHA e7271d7e1 verificó despliegue y catálogo público; noviembre 29.622 procesos y 158.363 OC según catálogo Git. No repetir ETL ni carga MER.
