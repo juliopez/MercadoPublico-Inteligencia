@@ -1,8 +1,8 @@
-name: Compra Agil recuperacion domingo 20 Chile
+name: Compra Agil recuperacion domingo 16 Chile
 on:
   schedule:
-    - cron: '0 23 * * 0'
-    - cron: '0 0 * * 1'
+    - cron: '0 19 * * 0'
+    - cron: '0 20 * * 0'
   workflow_dispatch:
 permissions:
   contents: write
@@ -13,7 +13,7 @@ concurrency:
 jobs:
   jornada:
     runs-on: ubuntu-latest
-    timeout-minutes: 540
+    timeout-minutes: 360
     env:
       CHILECOMPRA_TICKET: ${{ secrets.CHILECOMPRA_TICKET }}
       GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
@@ -23,6 +23,8 @@ jobs:
       MER_API_RUN_NOW: "1"
       MER_RECOVERY_SCHEDULE_CRON: ${{ github.event.schedule }}
     steps:
+      - name: Registrar inicio del presupuesto del runner
+        run: echo "MER_JOB_START=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
         with:
           ref: main
@@ -62,13 +64,20 @@ jobs:
           # Los runners hospedados tienen un límite práctico de 6 horas.
           # Reservar tiempo para exportación, índices y Pages; no agotar
           # el runner con consultas y dejar sin publicar datos confirmados.
-          inicio_lotes=$SECONDS
-          limite_lotes_segundos=14400
+          # Cinco horas desde el primer paso del job, reservando la sexta
+          # para checkpoint, exportación, índices y despliegue. Estimación
+          # conservadora: 12 s/detalle + 120 s de sobrecarga por lote.
+          limite_lotes_segundos=18000
           for indice in $(seq 1 12); do
-            if (( SECONDS - inicio_lotes >= limite_lotes_segundos )); then
+            restante=$((limite_lotes_segundos - ($(date +%s) - MER_JOB_START)))
+            capacidad=$(((restante - 120) / 12))
+            if (( capacidad < 1 )); then
               echo "LIMITE_LOTES_PUBLICACION_PARCIAL: conservar checkpoint y publicar MER"
               break
             fi
+            if (( capacidad > 400 )); then capacidad=400; fi
+            export MER_API_MAX_DETAIL="$capacidad"
+            echo "PRESUPUESTO_LOTE indice=$indice restante=${restante}s max_detalles=$capacidad"
             export MER_API_RUN_ID="gha-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-${indice}"
             python scripts/mer_api_recuperacion_fin_semana.py
             python - <<'PY'
