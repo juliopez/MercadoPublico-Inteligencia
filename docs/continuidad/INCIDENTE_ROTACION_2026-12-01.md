@@ -36,3 +36,10 @@ Estado: recuperación de diciembre confirmada; prevención definitiva en desarro
 - Restricción explícita del propietario: costo cero; no habilitar facturación ni contratar servicios.
 - Configuración propuesta: nombre Observatorio Mercado Público, correo de propietario como asistencia; pendiente completar consentimiento y cliente escritorio. OAuth limitado a creación del MER; mantener autenticación existente del ETL.
 - Antes del próximo cierre: verificar renovación duradera del token, creación aislada, permisos, idempotencia, calendario 2027 y despliegue local; no considerar resuelto hasta pruebas satisfactorias. Registrar cada paso y resultado aquí sin secretos.
+
+## Avance OAuth — 01/12/2026 09:44 Chile
+- Google Cloud confirma cuenta sin Workspace: público Interno no disponible; seleccionado Externo.
+- Marca Observatorio Mercado Público configurada con correo propietario. Cliente escritorio Observatorio - Rotacion mensual creado 09:37:55, opción agente IA desmarcada.
+- Se indicó reemplazar secreto mostrado accidentalmente; reemplazo y descarga segura aún no verificados. No registrar secretos.
+- Público sigue en Prueba, cero usuarios, botón Publicar app deshabilitado por información de marca incompleta incluso tras recarga. Propuesta: usar URL GitHub Pages existente y dominio juliopez.github.io si Google lo acepta, sin contratar dominio. Aceptación aún pendiente.
+- No generar token definitivo hasta resolver publicación y verificar renovación. No se ha certificado automatización ni modificado ETL en esta etapa.
