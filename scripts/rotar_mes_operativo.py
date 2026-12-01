@@ -83,16 +83,22 @@ def run(dry):
  if not following:
   # Preparar Sheets desde cero; no copiar datos de otro mes.
   title="MER_"+nperiod.replace("-","_")+"_OPERATIVO"
-  created=g.create(title)
+  from google.oauth2.credentials import Credentials as UserCredentials
+  oauth_path=pathlib.Path.home()/".config/mercadopublico/rotacion-oauth.json"
+  if not oauth_path.is_file():
+   raise SystemExit("BLOQUEO: falta autorización OAuth del propietario para crear MER")
+  owner=UserCredentials.from_authorized_user_file(str(oauth_path),scopes=["https://www.googleapis.com/auth/drive","https://www.googleapis.com/auth/spreadsheets"])
+  if not owner.valid:owner.refresh(Request())
+  # Crear directamente en la carpeta operativa con la identidad propietaria.
+  owner_g=gspread.authorize(owner)
+  created=owner_g.create(title,folder_id=opf)
   try:
    for tab,cols in SCHEMA.items():
     sheet=created.get_worksheet(0) if tab==next(iter(SCHEMA)) else created.add_worksheet(title=tab,rows=1000,cols=len(cols))
     if sheet.title!=tab:sheet.update_title(tab)
     sheet.update(range_name="A1",values=[cols])
    info=meta(created.id)
-   oldparents=info.get("parents",[])
-   q=urllib.parse.urlencode({"addParents":opf,"removeParents":",".join(oldparents),"fields":"id,name,parents","supportsAllDrives":"true"})
-   api("https://www.googleapis.com/drive/v3/files/"+created.id+"?"+q,token,"PATCH",{"name":title})
+   if opf not in info.get("parents",[]):raise RuntimeError("Destino no visible en carpeta operativa para cuenta de servicio")
    check(created.id,True)
    # El ID debe existir en GitHub antes de marcar octubre histórico.
    out=subprocess.run(["gh","api","repos/juliopez/MercadoPublico-Inteligencia/contents/config/catalogo_sheets.json"],capture_output=True,text=True,check=True)
