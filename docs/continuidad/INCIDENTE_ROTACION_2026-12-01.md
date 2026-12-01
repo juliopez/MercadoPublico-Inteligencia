@@ -1,0 +1,29 @@
+# Incidente P3 — cambio noviembre/diciembre 2026
+
+## Evidencia y recuperación (Chile)
+- 30/11 ETL 16:00 exitoso 16:05:35: 4 procesos nuevos, 607 actualizados, 23.361 OC nuevas, 8.334 actualizadas, 668 proveedores; exportación 7b3f95ab4 16:08:28: 32.467 procesos y 166.067 OC. Disparo 16:15 confirmado, no equivale a finalización remota.
+- Timer mensual activo: inició 30/11 19:00:50, falló 19:01:11 en g.create(title), HTTP 403 Service Accounts do not have storage quota. Conciliación 01/12 09:00 bloqueada por MER operativo no autorizado.
+- Se creó MER_2026_12_OPERATIVO mediante identidad propietaria, en carpeta operativa, con seis hojas SCHEMA. Operador confirmó lectura por cuenta de servicio y una fila de encabezado por hoja.
+- Registro temporal del destino en catálogo: 0ff9a35ef398dd7fe2ee41fb211921a3254aa6dd. Primer intento de recuperación falló por catálogo local desactualizado. Tras git pull --ff-only origin main, servicio confirmó ROTACION_OPERATIVA_CONFIRMADA 2026-11 siguiente 2026-12 a las 09:20:33.
+- Verificación independiente Drive y catálogo remoto: noviembre histórico, cierre_operativo_pendiente_conciliacion_oficial; diciembre único operativo, preparado_vacio_para_2026-12. No repetir rotación. No confundir con consolidación oficial del día 10. Conciliación matinal y ETL vespertino posteriores no acreditados en esta sesión.
+
+## Cambios autorizados publicados en main
+| Commit | Archivo | Cambio |
+|---|---|---|
+| a2f1f8e | scripts/ubuntu_rotacion_mensual.sh | git pull --ff-only bajo lock antes de evaluar |
+| 2132349 | scripts/rotar_mes_operativo.py | reconocer catálogo ya rotado |
+| be5f1cb | deploy/systemd/mercadopublico-rotacion.timer | añadir 08:00 L–V, conservar 19:00 y Persistent |
+| 427ba3f | scripts/rotar_mes_operativo.py | crear destino con OAuth propietario en carpeta operativa; comprobar acceso por cuenta de servicio |
+| ae6e458 | scripts/rotar_mes_operativo.py | omitir ejecución matinal del último hábil hasta 19:00 |
+| 2ee0170 | scripts/autorizar_rotacion_oauth.py | autorización interactiva local, token offline, permisos 0600 |
+
+No se modificaron los otros horarios ni procesos productivos. Consulta local git_estado posterior a las primeras cuatro correcciones mostró HEAD 0ff9a35 y archivos no rastreados; no se ha acreditado instalación posterior ni pruebas de ejecución de las mejoras.
+
+## Pendientes y criterios de cierre
+1. Confirmar cliente OAuth de escritorio, APIs Drive/Sheets habilitadas y configuración de consentimiento compatible con renovación duradera (modo Testing externo puede caducar a siete días). Instalar dependencia google-auth-oauthlib en .venv si falta. Guardar cliente como ~/.config/mercadopublico/rotacion-cliente-oauth.json; ejecutar script de autorización con .venv/bin/python; token en ~/.config/mercadopublico/rotacion-oauth.json. Nunca subir secretos ni imprimirlos. Verificar renovación y creación aislada, acceso de servicio y esquema; no tocar MER productivo en prueba.
+2. Revisar idempotencia real: si falla tras crear archivo antes de registrar catálogo, el código actual puede duplicar destino; si falla tras mover origen antes de actualizar catálogo, guardia de carpeta puede bloquear recuperación. Resolver ambos antes de instalar. Validar capacidad de edición y evidencia ETL antes de crear; revisar persistencia de credenciales renovadas y sincronización posterior del catálogo. La guardia de rotación ya completada solo verifica catálogo, no Drive.
+3. Verificar fuentes oficiales e incorporar calendario 2027 (actualmente solo 2026 autorizado). Considerar feriados regionales y transición anual.
+4. Probar sintaxis, casos de fechas, reintentos y fallos parciales en entorno aislado. Instalar versión final y timer systemd de usuario, daemon-reload y verificar próximos disparos. 08:00 es intento de recuperación, no garantía de finalizar antes de 09:00; Persistent depende de disponibilidad Ubuntu. Lock ocupado actualmente devuelve éxito sin reintento inmediato.
+5. Auditar próxima ejecución natural, incluyendo cierre diciembre y apertura enero, Drive, catálogo, logs y publicación. Reversión de código/timer solo con autorización; no revertir catálogo de diciembre ni mover hojas recuperadas.
+ 
+Estado: recuperación de diciembre confirmada; prevención definitiva en desarrollo, no validada. No ejecutar nuevamente la rotación de noviembre ni declarar funcionamiento desatendido.
