@@ -58,3 +58,6 @@ Estado: recuperación de diciembre confirmada; prevención definitiva en desarro
 - Operador confirmó reemplazo del secreto expuesto. Instaló JSON cliente con permisos 600 y ejecutó autorizar_rotacion_oauth.py; navegador confirmó fin del flujo.
 - Prueba local: Credenciales guardadas: True; Permisos: 0o600; Token de renovación disponible: True; Renovación exitosa: True (refresh explícito mediante google.auth.transport.requests.Request).
 - Evidencia de renovación inmediata, no garantía indefinida. Pendiente creación aislada en carpeta operativa y comprobación de acceso de cuenta de servicio, sin repetir rotación real. No registrar secretos.
+
+## Prueba aislada de creación OAuth — 01/12/2026
+Evidencia textual entregada por el operador: Creación mediante OAuth: OK; Lectura y escritura cuenta de servicio: OK; Libro temporal eliminado: OK. Se utilizó un nombre aleatorio PRUEBA_OAUTH_ en la carpeta operativa, escritura y lectura A1 por cuenta de servicio y eliminación mediante propietario. No se modificaron libros MER existentes. Queda acreditada la solución al impedimento de creación por cuota de cuenta de servicio, no la rotación integral. Pendientes: idempotencia ante fallos parciales, calendario 2027, pruebas aisladas del flujo completo e instalación/verificación del timer. No repetir rotación diciembre. Sin contratación de servicios.
