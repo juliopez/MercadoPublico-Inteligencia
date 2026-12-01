@@ -1,3 +1,7 @@
+# Actualización 01/12/2026 — recuperación publicada y verificada
+
+**Ante un fallo de cambio de mes, comenzar por [RUNBOOK_RECUPERACION_CAMBIO_MES.md](RUNBOOK_RECUPERACION_CAMBIO_MES.md).** Recuperación diciembre confirmada 10:20 en frontend: noviembre 34.116 procesos, diciembre cero, total 453.646. Exportación 647dc1967, derivados fa255c6ec. OAuth propietario configurado y probado; no repetir configuración mensual. Jornada nocturna incompleta, sin cotejo individual de códigos. Pendientes preventivos: calendario 2027, instalación timer y cruce nocturno. No repetir recuperación. Esta actualización prevalece sobre pendientes históricos de recuperación de diciembre.
+
 # Estado consolidado al 01/12/2026
 
 ## 01/12/2026 — rotación mensual recuperada, prevención pendiente
