@@ -72,7 +72,11 @@ def main():
  active=[(p,v) for p,v in cat["periodos"].items() if v.get("tipo")=="operativo"]
  if len(active)!=1:raise SystemExit("BLOQUEO: se requiere un único mes operativo en catálogo")
  excepcional=os.getenv("MER_API_CIERRE_EXCEPCIONAL","").strip()
- if excepcional:
+ if os.getenv("MER_API_NOCTURNA_PERIODO_FIJO")=="1":
+  from periodo_api_nocturna import seleccionar
+  period,dest=seleccionar(cat,target_date,now.date())
+  print("PERIODO_NOCTURNO_FIJO",period,dest["tipo"],flush=True)
+ elif excepcional:
   if excepcional!=calendar_period or not (cat["periodos"].get(excepcional) or {}).get("estado")=="cierre_operativo_pendiente_conciliacion_oficial":
    raise SystemExit("BLOQUEO: excepción solo mes recién archivado pendiente de conciliación")
   period,dest=excepcional,cat["periodos"][excepcional]
@@ -80,7 +84,7 @@ def main():
  else:
   period,dest=active[0]
  if period!=target[:7]:raise SystemExit("BLOQUEO: la fecha objetivo no pertenece al mes operativo")
- if period<calendar_period and not excepcional:raise SystemExit("BLOQUEO: mes operativo atrasado respecto de Santiago")
+ if period<calendar_period and not excepcional and os.getenv("MER_API_NOCTURNA_PERIODO_FIJO")!="1":raise SystemExit("BLOQUEO: mes operativo atrasado respecto de Santiago")
  if period>calendar_period and not excepcional:
   # Cambio de mes adelantado: no consultar ni poblar noviembre con registros de octubre.
   if os.getenv("MER_API_RUN_NOW")=="1":
