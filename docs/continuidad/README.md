@@ -1,4 +1,8 @@
-# Estado consolidado al 25/11/2026
+# Estado consolidado al 01/12/2026
+
+## 01/12/2026 — rotación mensual recuperada, prevención pendiente
+
+[Incidente, recuperación, commits y plan de cierre](INCIDENTE_ROTACION_2026-12-01.md). Fallo 403 de cuota de cuenta de servicio el 30/11 19:00; conciliación 09:00 bloqueada. Recuperación confirmada 01/12 09:20:33: noviembre histórico y diciembre único operativo. Se publicaron seis cambios de código/configuración; instalación, OAuth, calendario 2027, idempotencia y pruebas pendientes. No repetir recuperación ni declarar automatización validada.
 
 ## 29/11/2026 — recuperación fin de semana a las 16:00
 
