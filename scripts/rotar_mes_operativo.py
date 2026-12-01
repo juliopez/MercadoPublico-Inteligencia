@@ -45,7 +45,8 @@ def run(dry):
   else:
    print("NO_CORRESPONDE_ROTACION",day,"ultimo_habil",current_last);return
  period=closing_day.strftime("%Y-%m")
- if not dry and not recovery and now.hour<18:raise SystemExit("BLOQUEO: cierre solo después de las 18:00 Chile")
+ if not dry and not recovery and now.hour<19:
+  print("ROTACION_DIFERIDA_HASTA_1900",period);return
  cat=json.loads((ROOT/"config/catalogo_sheets.json").read_text())
  current=cat["periodos"].get(period);nperiod=next_month(closing_day).strftime("%Y-%m")
  following=cat["periodos"].get(nperiod)
