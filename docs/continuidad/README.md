@@ -1,3 +1,7 @@
+## Actualización 01/12/2026 — cruce nocturno
+
+Corrección publicada: 5886511 selector puro, c9f4af6 motor Actions con bandera exclusiva nocturna, dd2a25a workflow con preflight y exportación del período fijo, 8bf2b4a pruebas unitarias añadidas (ejecución aún no acreditada). Se admite período objetivo operativo o histórico pendiente de conciliación con operativo siguiente; se conserva fecha objetivo tras medianoche. Exportación usa excepción acotada al período validado. Sin cambios de horarios, lotes, ETL Ubuntu ni conciliación oficial. Auditoría automática programada 04/01/2027 alrededor de 11:00 Chile. Pendiente comprobar pruebas y ejecución natural; no certificar éxito integral antes de evidencia. Reversión de cambios nocturnos en orden inverso si se detecta regresión, sin revertir datos.
+
 ## Actualización 01/12/2026 10:29 Chile
 
 Evidencia terminal del propietario: calendario 2027 sincronizado en Ubuntu (9555d9454); timer respaldado e instalado, daemon-reload y restart exitosos. Loaded enabled, Active active (waiting), OnCalendar lunes a viernes 08:00 y 19:00, Persistent=true. Próximo disparo 01/12 19:00. OAuth propietario probado previamente. Quedan cerradas las tareas de instalación y sincronización del calendario; pendiente auditar rotación real diciembre/enero y tratamiento del cruce nocturno. No se acredita todavía ejecución integral desatendida. Esta actualización prevalece sobre pendientes anteriores de instalación. No se requieren más comandos del propietario en esta etapa.
