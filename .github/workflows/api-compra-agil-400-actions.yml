@@ -26,6 +26,7 @@ jobs:
       MER_API_DELAY_SECONDS: "10"
       MER_API_MAX_DETAIL: "400"
       MER_API_RUN_NOW: "1"
+      MER_API_NOCTURNA_PERIODO_FIJO: "1"
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,10 +51,13 @@ jobs:
           python -m pip install --disable-pip-version-check 'gspread>=6,<7' 'google-auth>=2,<3'
           python -m py_compile scripts/mer_api_actions_diaria.py
           python - <<'PY'
-          import json,os
-          c=json.load(open('config/catalogo_sheets.json'))
-          p=os.environ['PERIODO_SOLICITADO']
-          assert c['periodos'][p]['tipo']=='operativo', 'Sólo mes operativo vigente'
+          import json,os,sys,datetime
+          from zoneinfo import ZoneInfo
+          sys.path.insert(0,'scripts')
+          from periodo_api_nocturna import seleccionar
+          p,d=seleccionar(json.load(open('config/catalogo_sheets.json')),datetime.date.fromisoformat(os.environ['MER_API_FECHA_OBJETIVO']),datetime.datetime.now(ZoneInfo('America/Santiago')).date())
+          assert p==os.environ['PERIODO_SOLICITADO']
+          print('PERIODO_NOCTURNO_AUTORIZADO',p,d['tipo'])
           PY
       - name: Configurar identidad Git para rebase de checkpoints y publicación
         if: steps.ventana.outputs.ok == 'true'
@@ -204,7 +208,17 @@ jobs:
         if: always() && steps.ventana.outputs.ok == 'true' && (steps.lotes.outcome == 'success' || steps.lotes.outcome == 'failure')
         run: |
           set -euo pipefail
-          python scripts/exportar_mer_operativo_v2.py --periodo "$PERIODO_SOLICITADO" --aplicar --incluir-api
+          git fetch origin main
+          git rebase origin/main
+          python - <<'PY'
+          import json,os,sys,datetime
+          from zoneinfo import ZoneInfo
+          sys.path.insert(0,"scripts")
+          from periodo_api_nocturna import seleccionar
+          p,d=seleccionar(json.load(open("config/catalogo_sheets.json")),datetime.date.fromisoformat(os.environ["MER_API_FECHA_OBJETIVO"]),datetime.datetime.now(ZoneInfo("America/Santiago")).date())
+          assert p==os.environ["PERIODO_SOLICITADO"]
+          PY
+          MER_API_CIERRE_EXCEPCIONAL="$PERIODO_SOLICITADO" python scripts/exportar_mer_operativo_v2.py --periodo "$PERIODO_SOLICITADO" --aplicar --incluir-api
           for entidad in procesos ordenescompra ofertas resultados; do
             python scripts/indexar_busqueda_frontend_v2.py --periodo "$PERIODO_SOLICITADO" --entidad "$entidad"
             python scripts/generar_perfiles_v2.py --periodo "$PERIODO_SOLICITADO" --entidad "$entidad"
