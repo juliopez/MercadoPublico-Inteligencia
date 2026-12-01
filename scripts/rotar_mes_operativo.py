@@ -49,6 +49,8 @@ def run(dry):
  cat=json.loads((ROOT/"config/catalogo_sheets.json").read_text())
  current=cat["periodos"].get(period);nperiod=next_month(closing_day).strftime("%Y-%m")
  following=cat["periodos"].get(nperiod)
+ if current and current.get("tipo")=="historico" and following and following.get("tipo")=="operativo" and following.get("id") and following["id"]!=current.get("id"):
+  print("ROTACION_YA_COMPLETADA",period,nperiod);return
  if not current or current.get("tipo")!="operativo" or not current.get("id"):raise SystemExit("BLOQUEO: mes actual no operativo")
  secret=os.getenv("GOOGLE_APPLICATION_CREDENTIALS",str(pathlib.Path.home()/".config/mercadopublico/servicio-google.json"))
  credentials=Credentials.from_service_account_file(secret,scopes=["https://www.googleapis.com/auth/drive","https://www.googleapis.com/auth/spreadsheets"])
