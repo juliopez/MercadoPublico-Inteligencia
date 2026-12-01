@@ -53,3 +53,8 @@ Estado: recuperación de diciembre confirmada; prevención definitiva en desarro
 - Captura 09:52 confirma cambios de marca guardados y botón Publicar app habilitado tras incorporar las páginas de privacidad y condiciones.
 - Captura 09:53 confirma estado En producción, usuarios externos, 0 de 100 usuarios OAuth. Se supera la restricción de siete días propia de Testing para nuevos tokens; no implica garantía de renovación indefinida ni verificación de scopes.
 - Sin contratación de servicios ni habilitación de facturación observada. Pendiente confirmar reemplazo del secreto expuesto, instalación segura del JSON, autorización local y pruebas de renovación/creación aislada. No repetir rotación diciembre ni modificar ETL.
+
+## Autorización local — 01/12/2026 09:56 Chile
+- Operador confirmó reemplazo del secreto expuesto. Instaló JSON cliente con permisos 600 y ejecutó autorizar_rotacion_oauth.py; navegador confirmó fin del flujo.
+- Prueba local: Credenciales guardadas: True; Permisos: 0o600; Token de renovación disponible: True; Renovación exitosa: True (refresh explícito mediante google.auth.transport.requests.Request).
+- Evidencia de renovación inmediata, no garantía indefinida. Pendiente creación aislada en carpeta operativa y comprobación de acceso de cuenta de servicio, sin repetir rotación real. No registrar secretos.
