@@ -69,7 +69,9 @@ def run(dry):
   return b
  book=check(current["id"],False)
  old=meta(current["id"]);opf=cat["carpetas"]["operativo"];histf=cat["carpetas"]["historicos"]
- if old["id"]!=current["id"] or opf not in old.get("parents",[]):
+ newname="MER_"+period.replace("-","_")
+ already_moved=histf in old.get("parents",[]) and opf not in old.get("parents",[]) and old.get("name")==newname
+ if old["id"]!=current["id"] or (opf not in old.get("parents",[]) and not (already_moved and following)):
   raise ValueError("BLOQUEO DRIVE ORIGEN: id_esperado="+current["id"]+" id_observado="+str(old.get("id"))+" carpeta_esperada="+opf+" carpetas_visibles="+repr(old.get("parents",[]))+" nombre="+repr(old.get("name"))+"; comprobar visibilidad de carpetas para la cuenta de servicio, no forzar traslado")
  if following:
   if following.get("tipo")!="operativo" or following["id"]==current["id"]:raise ValueError("Destino preexistente inválido")
@@ -81,6 +83,11 @@ def run(dry):
   print("DESTINO_NO_REGISTRADO: se requerirá creación controlada con permisos Drive")
  if dry:
   print("ROTACION_PREPARADA",period,"->",nperiod,"destino",following["id"] if following else "POR_CREAR");return
+ # Exigir evidencia reciente del ETL de las 16:00 antes de archivar.
+ status=json.loads((ROOT/"salida_operativa/estado_sincronizacion.json").read_text())["ultima_ejecucion"]
+ stamp=dt.datetime.fromisoformat(status["ejecucion_chile"])
+ if status["estado"]!="EXITOSA" or status["periodo"]!=period or stamp.date()!=closing_day or stamp.hour<16:
+  raise SystemExit("BLOQUEO: falta ETL validado del último día hábil")
  if not following:
   # Preparar Sheets desde cero; no copiar datos de otro mes.
   title="MER_"+nperiod.replace("-","_")+"_OPERATIVO"
@@ -113,11 +120,6 @@ def run(dry):
   except Exception:
    print("BLOQUEO: creación incompleta; revisar archivo",created.id,"antes de reintentar",file=sys.stderr)
    raise
- # Exigir evidencia reciente del ETL de las 16:00 antes de archivar.
- status=json.loads((ROOT/"salida_operativa/estado_sincronizacion.json").read_text())["ultima_ejecucion"]
- stamp=dt.datetime.fromisoformat(status["ejecucion_chile"])
- if status["estado"]!="EXITOSA" or status["periodo"]!=period or stamp.date()!=closing_day or stamp.hour<16:
-  raise SystemExit("BLOQUEO: falta ETL validado del último día hábil")
  statefile=FOLDER/(period+".json")
  state=json.loads(statefile.read_text()) if statefile.exists() else {"periodo":period,"siguiente":nperiod,"id":current["id"]}
  if state.get("id")!=current["id"]:raise RuntimeError("Estado de rotación incompatible")
@@ -137,6 +139,8 @@ def run(dry):
  obj=json.loads(base64.b64decode(remote["content"]))
  entry=obj["periodos"][period]
  if entry["id"]!=current["id"]:raise RuntimeError("Catálogo remoto ID distinto")
+ dest=obj["periodos"].get(nperiod,{})
+ if dest.get("id")!=following["id"] or dest.get("tipo")!="operativo":raise RuntimeError("Catálogo remoto destino incompatible")
  if entry["tipo"]=="operativo":
   entry["tipo"]="historico"
   entry["estado"]="cierre_operativo_pendiente_conciliacion_oficial"
