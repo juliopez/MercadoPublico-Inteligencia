@@ -2,6 +2,7 @@
 Description=Evaluar rotacion mensual al cierre de jornada
 [Timer]
 OnCalendar=Mon..Fri *-*-* 19:00:00
+OnCalendar=Mon..Fri *-*-* 08:00:00
 Persistent=true
 Unit=mercadopublico-rotacion.service
 [Install]
