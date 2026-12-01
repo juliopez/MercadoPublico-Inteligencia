@@ -61,3 +61,10 @@ Estado: recuperación de diciembre confirmada; prevención definitiva en desarro
 
 ## Prueba aislada de creación OAuth — 01/12/2026
 Evidencia textual entregada por el operador: Creación mediante OAuth: OK; Lectura y escritura cuenta de servicio: OK; Libro temporal eliminado: OK. Se utilizó un nombre aleatorio PRUEBA_OAUTH_ en la carpeta operativa, escritura y lectura A1 por cuenta de servicio y eliminación mediante propietario. No se modificaron libros MER existentes. Queda acreditada la solución al impedimento de creación por cuota de cuenta de servicio, no la rotación integral. Pendientes: idempotencia ante fallos parciales, calendario 2027, pruebas aisladas del flujo completo e instalación/verificación del timer. No repetir rotación diciembre. Sin contratación de servicios.
+
+## Procedimiento reproducible y estado vigente
+OAuth ya configurado: NO repetir asistente ni autorización mensual. Proyecto mercadopublico-inteligencia, marca Observatorio Mercado Público, cliente escritorio Observatorio - Rotacion mensual, público externo En producción, dominio juliopez.github.io, página principal frontend-v2/ y enlaces privacidad.html y condiciones.html bajo esa misma ruta. Solo si se revoca o falla el token, diagnosticar y reautorizar con scripts/autorizar_rotacion_oauth.py. Dependencia google-auth-oauthlib en .venv. Cliente y token en ~/.config/mercadopublico/ con modo 600; no publicar contenido. Validación explícita de refresh y prueba temporal de creación/escritura/eliminación superadas. Costo adicional cero.
+
+## Endurecimiento posterior
+- 5491df5: evidencia ETL exigida antes de crear destino; permite continuar si origen ya está en histórico con nombre esperado y destino registrado; verifica ID y tipo del destino remoto antes de cerrar catálogo. Publicado en main, todavía sin pruebas aisladas ni instalación local acreditada.
+- Pendiente: recuperación de creación no registrada sin duplicados, pruebas de fallos parciales, calendario 2027 y timer. No ejecutar rotación real para probar.
