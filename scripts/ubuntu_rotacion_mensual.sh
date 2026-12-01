@@ -8,5 +8,6 @@ export GOOGLE_APPLICATION_CREDENTIALS="${GOOGLE_APPLICATION_CREDENTIALS:-$HOME/.
 mkdir -p logs
 exec 8>"$ROOT/logs/.mer_escritura_compartida.lock"
 flock -n 8 || { echo "MER ocupado; rotación aplazada";exit 0; }
+git pull --ff-only origin main
 test -x "$ROOT/.venv/bin/python" || { echo "Falta .venv" >&2; exit 1; }
 "$ROOT/.venv/bin/python" scripts/rotar_mes_operativo.py --aplicar
