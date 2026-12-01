@@ -43,3 +43,8 @@ Estado: recuperación de diciembre confirmada; prevención definitiva en desarro
 - Se indicó reemplazar secreto mostrado accidentalmente; reemplazo y descarga segura aún no verificados. No registrar secretos.
 - Público sigue en Prueba, cero usuarios, botón Publicar app deshabilitado por información de marca incompleta incluso tras recarga. Propuesta: usar URL GitHub Pages existente y dominio juliopez.github.io si Google lo acepta, sin contratar dominio. Aceptación aún pendiente.
 - No generar token definitivo hasta resolver publicación y verificar renovación. No se ha certificado automatización ni modificado ETL en esta etapa.
+
+## Marca OAuth — avance posterior
+- Página principal y dominio juliopez.github.io registrados sin error visible; publicación sigue deshabilitada según operador.
+- Propietario autorizó páginas independientes frontend-v2/privacidad.html (cb19d45) y frontend-v2/condiciones.html (42eddd1), sin modificar frontend principal ni contratar servicios.
+- Pendiente comprobar despliegue Pages, registrar ambas URL en marca, guardar y comprobar publicación. No se acredita todavía aceptación de Google, renovación de token ni reemplazo de secreto.
