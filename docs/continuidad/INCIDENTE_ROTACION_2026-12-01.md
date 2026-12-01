@@ -27,3 +27,12 @@ No se modificaron los otros horarios ni procesos productivos. Consulta local git
 5. Auditar próxima ejecución natural, incluyendo cierre diciembre y apertura enero, Drive, catálogo, logs y publicación. Reversión de código/timer solo con autorización; no revertir catálogo de diciembre ni mover hojas recuperadas.
  
 Estado: recuperación de diciembre confirmada; prevención definitiva en desarrollo, no validada. No ejecutar nuevamente la rotación de noviembre ni declarar funcionamiento desatendido.
+
+
+## Verificación de antecedentes OAuth — 01/12/2026 09:32 Chile
+- Historial octubre: ebf6dcf verifica libro noviembre; 6b71526 documenta permisos; c36b2e5 certifica rotación; 48ae298 actualiza catálogo. No acredita creación autónoma de libro nuevo.
+- Captura terminal: ~/.config/mercadopublico contiene api.env y servicio-google.json; no contiene cliente ni token OAuth de rotación. No se leyeron secretos.
+- Captura Google Cloud, proyecto mercadopublico-inteligencia: Google Auth Platform sin configurar. Se inició asistente de configuración; todavía no se creó cliente ni token.
+- Restricción explícita del propietario: costo cero; no habilitar facturación ni contratar servicios.
+- Configuración propuesta: nombre Observatorio Mercado Público, correo de propietario como asistencia; pendiente completar consentimiento y cliente escritorio. OAuth limitado a creación del MER; mantener autenticación existente del ETL.
+- Antes del próximo cierre: verificar renovación duradera del token, creación aislada, permisos, idempotencia, calendario 2027 y despliegue local; no considerar resuelto hasta pruebas satisfactorias. Registrar cada paso y resultado aquí sin secretos.
