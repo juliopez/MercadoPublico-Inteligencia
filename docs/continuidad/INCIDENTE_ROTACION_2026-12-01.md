@@ -48,3 +48,8 @@ Estado: recuperación de diciembre confirmada; prevención definitiva en desarro
 - Página principal y dominio juliopez.github.io registrados sin error visible; publicación sigue deshabilitada según operador.
 - Propietario autorizó páginas independientes frontend-v2/privacidad.html (cb19d45) y frontend-v2/condiciones.html (42eddd1), sin modificar frontend principal ni contratar servicios.
 - Pendiente comprobar despliegue Pages, registrar ambas URL en marca, guardar y comprobar publicación. No se acredita todavía aceptación de Google, renovación de token ni reemplazo de secreto.
+
+## OAuth en producción — 01/12/2026 09:53 Chile
+- Captura 09:52 confirma cambios de marca guardados y botón Publicar app habilitado tras incorporar las páginas de privacidad y condiciones.
+- Captura 09:53 confirma estado En producción, usuarios externos, 0 de 100 usuarios OAuth. Se supera la restricción de siete días propia de Testing para nuevos tokens; no implica garantía de renovación indefinida ni verificación de scopes.
+- Sin contratación de servicios ni habilitación de facturación observada. Pendiente confirmar reemplazo del secreto expuesto, instalación segura del JSON, autorización local y pruebas de renovación/creación aislada. No repetir rotación diciembre ni modificar ETL.
