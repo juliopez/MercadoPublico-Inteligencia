@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "fecha_publicacion": "2026-12-02T02:06:42.340236+00:00",
+  "fecha_publicacion": "2026-12-02T12:10:05.806951+00:00",
   "fuente": "Extractos públicos MER v2 de Google Sheets privadas, exportados por período",
   "periodos": [
     {
@@ -737,7 +737,7 @@
       "periodo": "2026-07",
       "tipo": "historico",
       "conteos": {
-        "procesos": 81015,
+        "procesos": 81017,
         "ofertas": 437855,
         "resultados": 54526,
         "ordenescompra": 151131
@@ -1490,7 +1490,7 @@
       "periodo": "2026-08",
       "tipo": "historico",
       "conteos": {
-        "procesos": 83974,
+        "procesos": 83976,
         "ofertas": 432111,
         "resultados": 65945,
         "ordenescompra": 153627
@@ -2253,7 +2253,7 @@
       "periodo": "2026-09",
       "tipo": "historico",
       "conteos": {
-        "procesos": 79677,
+        "procesos": 79690,
         "ofertas": 398018,
         "resultados": 48637,
         "ordenescompra": 149316
@@ -2957,7 +2957,7 @@
       "periodo": "2026-10",
       "tipo": "historico",
       "conteos": {
-        "procesos": 93953,
+        "procesos": 94028,
         "ofertas": 470841,
         "resultados": 56813,
         "ordenescompra": 181135
@@ -3057,7 +3057,8 @@
           "data/partes/procesos/2026-10/0091.json",
           "data/partes/procesos/2026-10/0092.json",
           "data/partes/procesos/2026-10/0093.json",
-          "data/partes/procesos/2026-10/0094.json"
+          "data/partes/procesos/2026-10/0094.json",
+          "data/partes/procesos/2026-10/0095.json"
         ],
         "ofertas": [
           "data/partes/ofertas/2026-10/0001.json",
@@ -3787,10 +3788,10 @@
       "periodo": "2026-11",
       "tipo": "historico",
       "conteos": {
-        "procesos": 34116,
+        "procesos": 34147,
         "ofertas": 17246,
         "resultados": 2326,
-        "ordenescompra": 166067
+        "ordenescompra": 166069
       },
       "partes": {
         "procesos": [
@@ -4030,15 +4031,14 @@
       "periodo": "2026-12",
       "tipo": "operativo",
       "conteos": {
-        "procesos": 1543,
+        "procesos": 719,
         "ofertas": 0,
         "resultados": 0,
-        "ordenescompra": 2
+        "ordenescompra": 0
       },
       "partes": {
         "procesos": [
-          "data/partes/procesos/2026-12/0001.json",
-          "data/partes/procesos/2026-12/0002.json"
+          "data/partes/procesos/2026-12/0001.json"
         ],
         "ofertas": [
           "data/partes/ofertas/2026-12/0001.json"
@@ -4053,8 +4053,8 @@
     }
   ],
   "ultima_exportacion": {
-    "periodo": "2026-12",
-    "fecha_utc": "2026-12-02T02:06:42.340236+00:00",
+    "periodo": "2026-11",
+    "fecha_utc": "2026-12-02T12:10:05.806951+00:00",
     "fuente": "MER_OPERATIVO_V2"
   }
 }
