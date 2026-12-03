@@ -1,5 +1,10 @@
 # Historial de continuidad y decisiones
 
+## 03/12/2026 — Pages: mitigación de desfase de derivados
+
+[Informe integral, evidencia, cambio, riesgos, auditoría y reversión](INCIDENTE_PAGES_2026-12-03.md). Commit productivo 92c7900: selección de snapshot consistente, seis intentos y controles adicionales de conteos. No se cambiaron disparadores ni generador de derivados. Run #628 (47209318015) pendiente de revisión por instrucción del operador; no declarar recuperación ni prevención validada. No repetir ETL ni modificar MER.
+
+
 ## 29/11/2026 — recuperación fin de semana a las 16:00
 
 Auditoría sábado: run 46220099818 inició domingo 00:22 por retraso del scheduler; seleccionó 02/11, cuatro lotes de 400 sin errores registrados, jornada incompleta, checkpoint conservado (límite anterior 14.400 s comprobado entre lotes). Catálogo 05:24: 31.222 procesos, 158.363 OC, 9.133 ofertas, 1.204 resultados; Pages 46242496889 verificó a las 05:28 en primer intento tras espera 30 s. Segundo disparo sábado omitido por selector. No certificar recuperación de Pages mediante reintentos sin incidente real.
