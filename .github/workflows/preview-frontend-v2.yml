@@ -42,13 +42,16 @@ jobs:
           # workflow_run apunta al SHA que inició la reparación. Los nuevos
           # agregados se publican después, así que desplegar main vigente.
           ref: main
-      - name: Comprobar sintaxis del JavaScript antes del despliegue
+      - name: Seleccionar y validar una instantánea consistente antes del despliegue
         run: |
-          node --check frontend-v2/js/app.js
-          node --check frontend-v2/js/analitica-visual.js
-      - name: Validar catálogo, integridad de partes y aislamiento de v1
-        run: |
-          python3 - <<'PY'
+          set -euo pipefail
+          for intento in 1 2 3 4 5 6; do
+            git fetch --no-tags origin main
+            git reset --hard FETCH_HEAD
+            echo "PAGES_CANDIDATO intento=$intento sha=$(git rev-parse HEAD)"
+            node --check frontend-v2/js/app.js
+            node --check frontend-v2/js/analitica-visual.js
+            if python3 - <<'PY'
           import json,pathlib
           root=pathlib.Path('frontend-v2')
           assert (root/'index.html').is_file()
@@ -88,8 +91,25 @@ jobs:
               modes=detail.get('modalidades',[])
               if modes:
                   assert sum(int(row[1]) for row in modes)==expected,(p,'modalidades_desfasadas')
+          for item in m.get('periodos',[]):
+              p=item['periodo']
+              for entity in ('procesos','ordenescompra','ofertas','resultados'):
+                  n=item['conteos'][entity]
+                  for folder,filename,key in [('analitica',entity+'.json','registros'),('busqueda',entity+'/meta.json','conteo'),('perfiles',entity+'/meta.json','registros')]:
+                      f=root/'data'/folder/p/filename
+                      assert f.is_file(),str(f)
+                      actual=json.loads(f.read_text())[key]
+                      assert actual==n,(p,entity,folder,actual,n)
           print('PREVIEW_V2_INTEGRIDAD_OK')
           PY
+            then
+              echo "PAGES_SHA_VALIDADO=$(git rev-parse HEAD)"
+              exit 0
+            fi
+            if [[ "$intento" != 6 ]]; then sleep 30; fi
+          done
+          echo "::error::No se encontró una instantánea consistente; conservar despliegue anterior"
+          exit 1
       - name: Construir sitio oficial V2 sin duplicar los datos históricos
         run: |
           set -euo pipefail
