@@ -12,8 +12,10 @@ on:
       - 'frontend-v2/data/partes/**'
       - '.github/workflows/publicacion-v2-post-etl.yml'
   schedule:
-    # Disparos UTC para 17:00 Santiago en verano e invierno
-    - cron: '0,15,30,45 20,21 * * 1-5'
+    # Vigilancia de derivados durante toda la captura incremental 16:15–22:00 Chile.
+    # UTC-3/UTC-4: la puerta local evita ejecuciones fuera de ventana.
+    - cron: '0,15,30,45 19-23 * * 1-5'
+    - cron: '0,15,30,45 0,1 * * 2-6'
   workflow_dispatch: # invocado también tras cargas API nocturnas
 permissions:
   contents: write
@@ -85,8 +87,8 @@ jobs:
           def done(valid,msg):
               with output.open("a") as f:f.write(f"ready={'true' if valid else 'false'}\nperiodo={period}\nperiodos={' '.join(targets)}\n")
               print(msg)
-          if os.environ["EVENTO"]=="schedule" and os.environ["ATTEMPT"]=="1" and (now.weekday()>4 or now.hour!=17):
-              done(False,"Fuera de las 17:00 Santiago");raise SystemExit(0)
+          if os.environ["EVENTO"]=="schedule" and os.environ["ATTEMPT"]=="1" and (now.weekday()>4 or not (16<=now.hour<22)):
+              done(False,"Fuera de ventana 16:00–22:00 Santiago");raise SystemExit(0)
           path="frontend-v2/data/catalogo-publico.json"
           if sum(x.get("periodo")==period for x in catalog["periodos"])!=1:
               done(False,"Mes vigente sin registro unico");raise SystemExit(0)
