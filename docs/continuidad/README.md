@@ -1,3 +1,8 @@
+
+## 03/12/2026 — Pages: mitigación de desfase de derivados
+
+[Informe integral, evidencia, cambio, riesgos, auditoría y reversión](INCIDENTE_PAGES_2026-12-03.md). Commit productivo 92c7900: selección de snapshot consistente, seis intentos y controles adicionales de conteos. No se cambiaron disparadores ni generador de derivados. Run #628 (47209318015) pendiente de revisión por instrucción del operador; no declarar recuperación ni prevención validada. No repetir ETL ni modificar MER.
+
 ## 03/12/2026 — desfase de derivados durante licitaciones 16:15
 
 Pages #627 run 47207813871, evento workflow_run, falló 18:34 Chile: analítica diciembre 3174 frente a catálogo 3574. Lotes licitaciones 1–4 publicados 16:50, 17:24, 17:58, 18:32; derivados intercalados 17:27. No atribuir a Compra Ágil ni afirmar pérdida de datos. El conector no identifica el workflow padre exacto. Corrección autorizada 92c7900 exclusivamente preview-frontend-v2.yml: hasta seis snapshots de main con espera 30 s, validación de fragmentos y analítica existente más conteos de búsqueda/perfiles/analítica de cuatro entidades por período, construcción desde el snapshot validado sin nuevo checkout. Reset hard solo en runner efímero. Se conservan disparadores, guardas y reintentos de artefacto; no se cambia captura, Sheets, cron ni rotación. Si no hay snapshot consistente se mantiene despliegue anterior y falla explícitamente. No garantiza recuperación si el generador no se ejecuta o falla. Run 47209318015 iniciado, resultado pendiente; comprobación exhaustiva por conector limitada por número de llamadas. Reversión: revertir 92c7900 previa autorización. No repetir ETL ni carga MER.
