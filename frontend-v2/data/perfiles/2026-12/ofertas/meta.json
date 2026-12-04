@@ -4,9 +4,9 @@
   "entidad": "ofertas",
   "campo_actor": "proveedor",
   "campo_monto": "monto_ofertado_clp",
-  "registros": 11,
-  "registros_identificados": 11,
-  "actores": 9,
-  "archivos": 8,
+  "registros": 19,
+  "registros_identificados": 19,
+  "actores": 17,
+  "archivos": 16,
   "nota": "Cifras descriptivas por entidad/mes; registros y montos no equivalen a operaciones únicas ni adjudicaciones verificadas."
 }
