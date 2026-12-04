@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "fecha_publicacion": "2026-12-04T12:11:58.018060+00:00",
+  "fecha_publicacion": "2026-12-04T19:03:43.146620+00:00",
   "fuente": "Extractos públicos MER v2 de Google Sheets privadas, exportados por período",
   "periodos": [
     {
@@ -4041,7 +4041,7 @@
         "procesos": 5254,
         "ofertas": 19,
         "resultados": 0,
-        "ordenescompra": 10045
+        "ordenescompra": 27458
       },
       "partes": {
         "procesos": [
@@ -4069,14 +4069,31 @@
           "data/partes/ordenescompra/2026-12/0008.json",
           "data/partes/ordenescompra/2026-12/0009.json",
           "data/partes/ordenescompra/2026-12/0010.json",
-          "data/partes/ordenescompra/2026-12/0011.json"
+          "data/partes/ordenescompra/2026-12/0011.json",
+          "data/partes/ordenescompra/2026-12/0012.json",
+          "data/partes/ordenescompra/2026-12/0013.json",
+          "data/partes/ordenescompra/2026-12/0014.json",
+          "data/partes/ordenescompra/2026-12/0015.json",
+          "data/partes/ordenescompra/2026-12/0016.json",
+          "data/partes/ordenescompra/2026-12/0017.json",
+          "data/partes/ordenescompra/2026-12/0018.json",
+          "data/partes/ordenescompra/2026-12/0019.json",
+          "data/partes/ordenescompra/2026-12/0020.json",
+          "data/partes/ordenescompra/2026-12/0021.json",
+          "data/partes/ordenescompra/2026-12/0022.json",
+          "data/partes/ordenescompra/2026-12/0023.json",
+          "data/partes/ordenescompra/2026-12/0024.json",
+          "data/partes/ordenescompra/2026-12/0025.json",
+          "data/partes/ordenescompra/2026-12/0026.json",
+          "data/partes/ordenescompra/2026-12/0027.json",
+          "data/partes/ordenescompra/2026-12/0028.json"
         ]
       }
     }
   ],
   "ultima_exportacion": {
-    "periodo": "2026-11",
-    "fecha_utc": "2026-12-04T12:11:58.018060+00:00",
+    "periodo": "2026-12",
+    "fecha_utc": "2026-12-04T19:03:43.146620+00:00",
     "fuente": "MER_OPERATIVO_V2"
   }
 }
