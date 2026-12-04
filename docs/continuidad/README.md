@@ -1,3 +1,7 @@
+# Actualización 03/12/2026 — Compra Ágil nocturna
+
+[Incidente #85 y corrección autorizada](INCIDENTE_API_NOCTURNA_2026-12-03.md). Commit 2b9ba07, control de pausa previo al lote; pruebas aisladas superadas, recuperación integral pendiente. Iniciar ejecución nueva desde main, no reintentar definición antigua.
+
 
 ## 03/12/2026 — Pages: mitigación de desfase de derivados
 
