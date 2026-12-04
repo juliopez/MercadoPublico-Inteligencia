@@ -120,6 +120,46 @@ jobs:
           assert n.hour>=22 or n.hour<5, 'Fin de ventana de nuevos lotes'
           PY
             then break; fi
+            # Respetar checkpoint antes de invocar un motor que puede salir sin reporte.
+            espera="$(python - "$((limite_lotes_segundos - SECONDS + inicio_lotes))" <<'PY'
+          import datetime as dt,json,os,sys
+          from zoneinfo import ZoneInfo
+          def decision(state, now, remaining):
+              if state.get('completa'):
+                  return -1
+              if remaining <= 0 or not (now.hour >= 22 or now.hour < 5):
+                  return -1
+              pause = state.get('pausa_hasta')
+              if not pause:
+                  return 0
+              end = dt.datetime.fromisoformat(pause)
+              if end.tzinfo is None:
+                  end = end.replace(tzinfo=now.tzinfo)
+              wait = max(0, int((end-now).total_seconds())+1)
+              cutoff = now.replace(hour=5,minute=0,second=0,microsecond=0)
+              if now.hour >= 22:
+                  cutoff += dt.timedelta(days=1)
+              return wait if wait < min(remaining,(cutoff-now).total_seconds()) else -1
+          state=json.load(open('control/cola_api_mer.json')).get('jornadas_actions',{}).get(os.environ['MER_API_FECHA_OBJETIVO'],{})
+          print(decision(state,dt.datetime.now(ZoneInfo('America/Santiago')),int(sys.argv[1])))
+          PY
+            )"
+            if (( espera < 0 )); then
+              echo 'JORNADA_COMPLETA_O_PAUSA_FUERA_DE_PRESUPUESTO: publicar MER confirmado'
+              break
+            fi
+            if (( espera > 0 )); then
+              echo "CUOTA_API_ENFRIAMIENTO: esperar $espera segundos"
+              sleep "$espera"
+            fi
+            if (( SECONDS - inicio_lotes >= limite_lotes_segundos )); then break; fi
+            if ! python - <<'PY'
+          import datetime
+          from zoneinfo import ZoneInfo
+          n=datetime.datetime.now(ZoneInfo('America/Santiago'))
+          assert n.hour>=22 or n.hour<5
+          PY
+            then break; fi
             export MER_API_RUN_ID="gha-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}-${indice}"
             python scripts/mer_api_actions_diaria.py
             python - <<'PY'
@@ -184,14 +224,7 @@ jobs:
           assert s.get('completa') is True
           PY
             then echo 'JORNADA_AGOTADA'; break; fi
-            if python - <<'PY'
-          import datetime,json,os
-          from zoneinfo import ZoneInfo
-          state=json.load(open('control/cola_api_mer.json'))['jornadas_actions'][os.environ['MER_API_FECHA_OBJETIVO']]
-          pause=state.get('pausa_hasta')
-          assert not pause or pause<=datetime.datetime.now(ZoneInfo('America/Santiago')).isoformat(), 'API en enfriamiento'
-          PY
-            then :; else echo 'CUOTA_API_ENFRIAMIENTO'; break; fi
+            # El siguiente lote evalúa el enfriamiento persistido antes de consultar.
           done
       - name: Resguardar estado aun ante falla
         if: always() && steps.ventana.outputs.ok == 'true'
