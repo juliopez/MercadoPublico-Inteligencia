@@ -13,6 +13,7 @@ import pathlib
 import shutil
 import subprocess
 import sys
+import time
 from zoneinfo import ZoneInfo
 
 TZ = ZoneInfo("America/Santiago")
@@ -58,6 +59,27 @@ def ejecuciones():
     return result["workflow_runs"]
 
 
+def consultar_con_reintentos(objetivo, ejecutar, intentos=5):
+    """Reintentar solo la lectura GET; nunca repetir un POST ambiguo."""
+    for intento in range(1, intentos + 1):
+        if ejecutar and jornada(dt.datetime.now(TZ)) != (objetivo, True):
+            raise RuntimeError("Ventana nocturna vencida durante reintentos")
+        try:
+            return ejecuciones()
+        except (RuntimeError, subprocess.TimeoutExpired) as exc:
+            msg = str(exc).lower()
+            transitorio = isinstance(exc, subprocess.TimeoutExpired) or any(
+                x in msg for x in ("error connecting", "connection refused",
+                "connection reset", "temporary failure", "no such host",
+                "network is unreachable", "i/o timeout", "tls handshake timeout",
+                "http 502", "http 503", "http 504")
+            )
+            if not transitorio or intento == intentos:
+                raise
+            print("REINTENTO_CONEXION", f"intento={intento}/{intentos}", "espera=30s", flush=True)
+            time.sleep(30)
+
+
 def decidir(runs, objetivo):
     """No iniciar si existe una ejecución activa O ya se lanzó la jornada.
 
@@ -91,7 +113,7 @@ def main():
     LOCK.parent.mkdir(parents=True, exist_ok=True)
     with LOCK.open("w") as handle:
         fcntl.flock(handle.fileno(), fcntl.LOCK_EX)
-        runs = ejecuciones()
+        runs = consultar_con_reintentos(objetivo, args.ejecutar)
         permitido_disparo, razon = decidir(runs, objetivo)
         print("ESTADO_GITHUB", razon, flush=True)
         if args.verificar:
@@ -99,6 +121,9 @@ def main():
             return
         if not permitido_disparo:
             print("OMITIDA_SIN_DUPLICADOS", flush=True)
+            return
+        if jornada(dt.datetime.now(TZ)) != (objetivo, True):
+            print("OMITIDA_FUERA_VENTANA", flush=True)
             return
         comando_gh("workflow", "run", WORKFLOW, "--repo", REPO, "--ref", "main")
         print("WORKFLOW_DISPATCH_SOLICITADO", "jornada=" + objetivo.isoformat(), flush=True)
