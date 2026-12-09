@@ -20,7 +20,7 @@ La programación previa de GitHub `schedule` **se conserva como respaldo**. `con
 **Los commits no instalan unidades systemd en un equipo remoto.** Efectuar una sola vez bajo el usuario habitual que tiene acceso al repositorio:
 
 ```bash
-cd ~/MercadoPublico-Inteligencia
+cd "/home/julio/Julio Lopez/chilecompra/MercadoPublico-Inteligencia"
 git pull --ff-only origin main
 gh auth status
 bash scripts/instalar_disparador_api_github_ubuntu.sh --verificar
@@ -70,3 +70,5 @@ Mitigación en `.github/workflows/api-compra-agil-400-actions.yml`: el ciclo de 
 Journal del operador: timer recuperó disparo 22:44:58, jornada autorizada, GET GitHub falló error connecting to api.github.com. Inicio manual del servicio 22:57:14, WORKFLOW_DISPATCH_SOLICITADO 22:57:18. Aceptación no acredita ejecución completa. Causa exacta de red no probada.
 
 Cambio autorizado: eb7dfc3 (script), 7367a8d (instalador). Cinco intentos totales GET ante errores transitorios reconocidos, 30 s entre intentos, timeout CLI 45 s intacto; comprobar ventana antes de cada intento y POST. No repetir POST ambiguo; conservar lock y deduplicación. TimeoutStartSec 180→480 para cubrir hasta 390 s nominales (5 GET x45 +4x30 + POST45), sin contar espera lock. Sin cambios a cron, horarios, workflow, motor, Sheets ni Pages. 15 pruebas unitarias con mocks superadas en laboratorio aislado Ubuntu (0f24e06772e947a08be149279d86b982); no prueba real de hibernación. Pendiente sincronizar repo local y actualizar unidad de usuario; agente no tiene autorización de instalación. Respaldar unidad service y timer antes de instalar. Reversión: revertir commits de código e instalador y pruebas, sincronizar y restaurar unidades respaldadas, daemon-reload; no revertir datos. No repetir disparo de hoy. 
+
+**Confirmación 08/12/2026, 23:04 aproximadamente:** operador reporta TIMER_USUARIO_INSTALADO, active (waiting), siguiente 09/12 22:05, SIN_CAMBIOS_AL_CRON_1600. Ruta real corroborada por agente local: `/home/julio/Julio Lopez/chilecompra/MercadoPublico-Inteligencia`. Instalación reportada exitosa; pendiente verificar timeout efectivo y reintentos en condiciones reales.
