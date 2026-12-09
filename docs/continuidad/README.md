@@ -1,3 +1,7 @@
+# Actualización 08/12/2026 — disparador nocturno Ubuntu
+
+Disparo recuperado 22:44:58 tras hibernación, fallo conexión GitHub; solicitud manual aceptada 22:57:18. Corrección autorizada eb7dfc3, 7367a8d, pruebas 567e7fa (15/15 laboratorio). Cinco intentos GET, 30 s, timeout servicio 480 s; no repetir POST ambiguo. Pendiente instalación local y validación natural. [Incidente y reversión](../INSTALACION_DISPARADOR_API_GITHUB_UBUNTU.md#incidente-08122026--recuperación-tras-hibernación). No repetir jornada de hoy.
+
 # Actualización 03/12/2026 — Compra Ágil nocturna
 
 [Incidente #85 y corrección autorizada](INCIDENTE_API_NOCTURNA_2026-12-03.md). Commit 2b9ba07, control de pausa previo al lote; pruebas aisladas superadas, recuperación integral pendiente. Iniciar ejecución nueva desde main, no reintentar definición antigua.
