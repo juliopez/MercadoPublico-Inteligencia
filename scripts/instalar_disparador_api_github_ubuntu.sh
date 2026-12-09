@@ -32,7 +32,7 @@ Wants=network-online.target
 Type=oneshot
 Environment=PATH=/usr/local/bin:/usr/bin:/bin
 ExecStart=/usr/bin/python3 "$ROOT/scripts/ubuntu_disparar_api_actions.py" --ejecutar
-TimeoutStartSec=180
+TimeoutStartSec=480
 UNIT
 cat >"$UNIT_DIR/$NAME.timer" <<UNIT
 [Unit]
