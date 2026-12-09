@@ -2,6 +2,7 @@ import datetime as dt
 import importlib.util
 import pathlib
 import unittest
+from unittest.mock import patch
 from zoneinfo import ZoneInfo
 
 PATH = pathlib.Path(__file__).resolve().parents[1] / "scripts/ubuntu_disparar_api_actions.py"
@@ -44,6 +45,33 @@ class DisparadorTest(unittest.TestCase):
         self.assertTrue(MOD.decidir(x, dt.date(2026, 11, 4))[0])
     def test_cambio_de_mes(self):
         self.assertEqual(MOD.jornada(instante("2026-12-01T02:30")), (dt.date(2026, 11, 30), True))
+
+class ReintentosTest(unittest.TestCase):
+    def test_recupera_conexion(self):
+        with patch.object(MOD, "ejecuciones", side_effect=[RuntimeError("GitHub CLI: error connecting to api.github.com"), []]) as get, patch.object(MOD.time, "sleep") as sleep:
+            self.assertEqual(MOD.consultar_con_reintentos(None, False), [])
+            self.assertEqual(get.call_count, 2)
+            sleep.assert_called_once_with(30)
+
+    def test_agota_cinco_intentos(self):
+        with patch.object(MOD, "ejecuciones", side_effect=RuntimeError("error connecting")) as get, patch.object(MOD.time, "sleep") as sleep:
+            with self.assertRaises(RuntimeError):
+                MOD.consultar_con_reintentos(None, False)
+            self.assertEqual(get.call_count, 5)
+            self.assertEqual(sleep.call_count, 4)
+
+    def test_no_reintenta_error_permanente(self):
+        with patch.object(MOD, "ejecuciones", side_effect=RuntimeError("HTTP 401")) as get, patch.object(MOD.time, "sleep") as sleep:
+            with self.assertRaises(RuntimeError):
+                MOD.consultar_con_reintentos(None, False)
+            get.assert_called_once()
+            sleep.assert_not_called()
+
+    def test_ventana_vencida(self):
+        with patch.object(MOD, "jornada", return_value=(None, False)), patch.object(MOD, "ejecuciones") as get:
+            with self.assertRaises(RuntimeError):
+                MOD.consultar_con_reintentos(None, True)
+            get.assert_not_called()
 
 if __name__ == "__main__":
     unittest.main()
