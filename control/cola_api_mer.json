@@ -208095,10 +208095,15 @@
           "ultima_consulta": "2026-12-08",
           "proxima_revision": "2026-12-11",
           "intentos": 0
+        },
+        "4066-593-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-09",
+          "proxima_revision": "2026-12-12",
+          "intentos": 0
         }
       },
-      "completa": false,
-      "preliminar": true,
+      "completa": true,
       "fecha_cursor": "2026-12-08"
     }
   }
