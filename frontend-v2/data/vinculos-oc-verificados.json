@@ -82203,6 +82203,14 @@
       "limite": "Relación de origen; no acredita adjudicación ni pago"
     },
     {
+      "codigo_proceso": "2085-499-COT26",
+      "codigo_oc": "2085-985-AG26",
+      "periodo_oc": "2026-12",
+      "estado_verificacion": "confirmado_documentalmente",
+      "fuente": "MER v2 / ZIP oficial OC / Descripcion/Obervaciones",
+      "limite": "Relación de origen; no acredita adjudicación ni pago"
+    },
+    {
       "codigo_proceso": "2085-504-COT26",
       "codigo_oc": "2085-979-AG26",
       "periodo_oc": "2026-12",
@@ -82219,8 +82227,48 @@
       "limite": "Relación de origen; no acredita adjudicación ni pago"
     },
     {
+      "codigo_proceso": "2085-508-COT26",
+      "codigo_oc": "2085-966-AG26",
+      "periodo_oc": "2026-12",
+      "estado_verificacion": "confirmado_documentalmente",
+      "fuente": "MER v2 / ZIP oficial OC / Descripcion/Obervaciones",
+      "limite": "Relación de origen; no acredita adjudicación ni pago"
+    },
+    {
+      "codigo_proceso": "2085-509-COT26",
+      "codigo_oc": "2085-967-AG26",
+      "periodo_oc": "2026-12",
+      "estado_verificacion": "confirmado_documentalmente",
+      "fuente": "MER v2 / ZIP oficial OC / Descripcion/Obervaciones",
+      "limite": "Relación de origen; no acredita adjudicación ni pago"
+    },
+    {
+      "codigo_proceso": "2085-510-COT26",
+      "codigo_oc": "2085-968-AG26",
+      "periodo_oc": "2026-12",
+      "estado_verificacion": "confirmado_documentalmente",
+      "fuente": "MER v2 / ZIP oficial OC / Descripcion/Obervaciones",
+      "limite": "Relación de origen; no acredita adjudicación ni pago"
+    },
+    {
+      "codigo_proceso": "2085-512-COT26",
+      "codigo_oc": "2085-969-AG26",
+      "periodo_oc": "2026-12",
+      "estado_verificacion": "confirmado_documentalmente",
+      "fuente": "MER v2 / ZIP oficial OC / Descripcion/Obervaciones",
+      "limite": "Relación de origen; no acredita adjudicación ni pago"
+    },
+    {
       "codigo_proceso": "2085-522-COT26",
       "codigo_oc": "2085-986-AG26",
+      "periodo_oc": "2026-12",
+      "estado_verificacion": "confirmado_documentalmente",
+      "fuente": "MER v2 / ZIP oficial OC / Descripcion/Obervaciones",
+      "limite": "Relación de origen; no acredita adjudicación ni pago"
+    },
+    {
+      "codigo_proceso": "2085-555-COT26",
+      "codigo_oc": "2085-1007-AG26",
       "periodo_oc": "2026-12",
       "estado_verificacion": "confirmado_documentalmente",
       "fuente": "MER v2 / ZIP oficial OC / Descripcion/Obervaciones",
@@ -83995,8 +84043,24 @@
       "limite": "Relación de origen; no acredita adjudicación ni pago"
     },
     {
+      "codigo_proceso": "3517-289-COT26",
+      "codigo_oc": "3517-302-AG26",
+      "periodo_oc": "2026-12",
+      "estado_verificacion": "confirmado_documentalmente",
+      "fuente": "MER v2 / ZIP oficial OC / Descripcion/Obervaciones",
+      "limite": "Relación de origen; no acredita adjudicación ni pago"
+    },
+    {
       "codigo_proceso": "3517-290-COT26",
       "codigo_oc": "3517-290-AG26",
+      "periodo_oc": "2026-12",
+      "estado_verificacion": "confirmado_documentalmente",
+      "fuente": "MER v2 / ZIP oficial OC / Descripcion/Obervaciones",
+      "limite": "Relación de origen; no acredita adjudicación ni pago"
+    },
+    {
+      "codigo_proceso": "3517-291-COT26",
+      "codigo_oc": "3517-303-AG26",
       "periodo_oc": "2026-12",
       "estado_verificacion": "confirmado_documentalmente",
       "fuente": "MER v2 / ZIP oficial OC / Descripcion/Obervaciones",
