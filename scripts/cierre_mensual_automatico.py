@@ -61,8 +61,10 @@ def main():
     prior=json.loads(state.read_text()) if state.exists() else {}
     if prior.get("estado")=="CONCILIACION_HISTORICA_VERIFICADA":
         print("CIERRE_YA_COMPLETADO",period);return
-    # Se prepara el paquete de tres fuentes con huellas y CSV validados.
-    run("orquestar_cierre_mensual.py","--periodo",period)
+    evidence=home/"constancia_carga_real.json"
+    if not evidence.exists():
+        # Se prepara el paquete de tres fuentes con huellas y CSV validados.
+        run("orquestar_cierre_mensual.py","--periodo",period)
     package=home/"preparados"
     report=json.loads((package/"informe.json").read_text())
     if report.get("periodo")!=period or report.get("validacion_filas")!="OK":
@@ -70,21 +72,20 @@ def main():
     for table in TABLES:
         if not (package/(table+".csv")).is_file():
             raise RuntimeError("CSV histórico ausente: "+table)
-    # El diagnóstico escribe snapshots y la política de precedencia.
-    # Ante cualquier discrepancia estructural o fuente no apta, falla sin escritura.
-    run("diagnosticar_cierre_integrado.py","--periodo",period)
-    diagnosis=json.loads((home/"resumen_diagnostico_cierre.json").read_text())
-    if diagnosis.get("estado")!="DIAGNOSTICO_OFICIAL_MENSUAL_LISTO_PENDIENTE_CARGA":
-        raise RuntimeError("Diagnóstico insuficiente")
-    policy=json.loads((home/"precedencia_oficial_mensual.json").read_text())
-    if policy.get("fuente_prioritaria")!="HISTORICO_OFICIAL_MENSUAL":
-        raise RuntimeError("Precedencia no documentada")
-    # Reutiliza el motor que toma respaldo ANTES de escribir y verifica seis hojas.
-    # Una constancia de carga válida permite recuperar después de un reinicio.
-    from ejecutar_cierre_supervisado import cargar
-    evidence=home/"constancia_carga_real.json"
     if not evidence.exists():
+        # El diagnóstico escribe snapshots y la política de precedencia.
+        # Ante cualquier discrepancia estructural o fuente no apta, falla sin escritura.
+        run("diagnosticar_cierre_integrado.py","--periodo",period)
+        diagnosis=json.loads((home/"resumen_diagnostico_cierre.json").read_text())
+        if diagnosis.get("estado")!="DIAGNOSTICO_OFICIAL_MENSUAL_LISTO_PENDIENTE_CARGA":
+            raise RuntimeError("Diagnóstico insuficiente")
+        policy=json.loads((home/"precedencia_oficial_mensual.json").read_text())
+        if policy.get("fuente_prioritaria")!="HISTORICO_OFICIAL_MENSUAL":
+            raise RuntimeError("Precedencia no documentada")
+        from ejecutar_cierre_supervisado import cargar
         cargar(period,home)
+    else:
+        print("REANUDAR_DESDE_CONSTANCIA",period)
     proof=json.loads(evidence.read_text())
     if proof.get("periodo")!=period or proof.get("id")!=item["id"] or proof.get("estado")!="CARGA_VERIFICADA":
         raise RuntimeError("Falta constancia de carga con verificación")
