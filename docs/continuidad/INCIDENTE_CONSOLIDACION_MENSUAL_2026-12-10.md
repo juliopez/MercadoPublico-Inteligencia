@@ -1,6 +1,6 @@
 # Incidente de consolidación mensual — 10/12/2026
 
-Estado: recuperación de publicación realizada; cierre administrativo y prevención pendientes. Horas America/Santiago.
+Estado: recuperación de publicación realizada; código preventivo instalado; cierre administrativo y validación integral pendientes. Horas America/Santiago.
 
 ## Cronología y evidencia
 - 09:00: conciliación cronológica verificada, 827 procesos y 13.874 OC trasladados. Commit 195b5c522dfece21591594cf74a57ac35f02ce15. Pages run 48542818383 falló por búsqueda agosto (83983 frente a 83986); run 48543629489 recuperó el despliegue.
@@ -42,3 +42,16 @@ Constancia de seis tablas: Procesos 106042, Ofertas 484190, Resultados 64228, Or
 Conservar rama de respaldo y constancia. No revertir datos históricos ni usar force push como medida de recuperación. Si se requiere revertir una futura corrección de código, hacerlo de forma acotada y autorizada, preservando datos. La recuperación manual no constituye una solución preventiva.
 
 Documento reconstruido a partir de evidencia operativa de la sesión y commits; no sustituye los logs originales. No se modifican scripts ni datos con esta actualización.
+
+## Actualización posterior — corrección preventiva e instalación, 10/12/2026
+
+- 7c94a9e0cdd23c9fdb610c0dee54fedbfa5d1f3a: el orquestador omite preparación, diagnóstico y carga cuando existe constancia; conserva comprobación de informe, CSV, identidad, respaldo y seis tablas.
+- 843467b7358c505334edeaf2875625fc8cdf4603: publicación en worktree temporal separado; reintentos de Git. El rebase inicial no resuelve conflictos persistentes del catálogo.
+- ab5e8df14d98a069b6b33ffe040606a8e2777442: sustituye rebase por integración selectiva desde origin/main, restaura exclusivamente rutas del período, integra su entrada de catálogo, conserva otros períodos y valida antes de push normal. Cierre privado actualiza solo estado del período, comprobando identidad. Cinco intentos ante errores de subprocess; no force push.
+- Instalación: operador ejecutó pull --ff-only bajo flock compartido y aportó salida HEAD -> main, origin/main, origin/HEAD en ab5e8df14d. Archivos locales no rastreados preservados. Confirmación válida para ese instante, anterior a esta actualización documental.
+
+### Evidencia de pruebas y límites
+Laboratorio Ubuntu job 8802103b59084939a1b90dbf100b15e2, código 1: compilación del publicador superada, prueba Git bloqueada por FileNotFoundError: git. La conversación posteriormente informó una prueba Git exitosa, pero no existe salida de herramienta que la acredite; no se certifica ese resultado. Pendientes prueba reproducible de concurrencia, rechazo de push, eliminación de fragmentos obsoletos, idempotencia, cambios concurrentes del mismo período y validación integral Sheets/Pages. El timeout OAuth no tiene todavía corrección específica certificada. Revisar además espera Pages por SHA cuando otro commit lo supera y sincronización del checkout operativo tras publicación aislada. No declarar garantía de ejecución desatendida.
+
+### Estado y próximo control
+Código preventivo publicado e instalado, validación integral pendiente. Próxima ventana prevista 11/01/2027, sujeta al calendario y puerta de ejecución. No repetir carga de noviembre. Pendientes administrativos y verificación directa del sitio indicados arriba siguen abiertos hasta evidencia. Reversión de código mediante commits acotados, sin revertir datos ni forzar push. Esta actualización modifica documentación exclusivamente.
