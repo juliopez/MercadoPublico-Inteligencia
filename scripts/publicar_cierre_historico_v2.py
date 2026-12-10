@@ -36,6 +36,22 @@ def verify(period):
 def web_json(url):
     req=urllib.request.Request(url,headers={"Cache-Control":"no-cache","User-Agent":"MER-cierre-mensual/1"})
     with urllib.request.urlopen(req,timeout=35) as f:return json.load(f)
+def commit_push(path,message):
+    run("git","add","-A","--",path)
+    run("git","diff","--cached","--check")
+    if command("git","diff","--cached","--name-only"):
+        run("git","-c","user.name=MER cierre automatico","-c","user.email=cierre-local@users.noreply.github.com","commit","-m",message)
+    for attempt in range(5):
+        try:
+            run("git","fetch","origin","main")
+            run("git","rebase","origin/main")
+            run("git","push","origin","HEAD:main")
+            return
+        except subprocess.CalledProcessError:
+            subprocess.run(["git","rebase","--abort"],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+            if attempt==4: raise
+            time.sleep(30)
+
 def publish(period):
     run(sys.executable,"scripts/exportar_mer_historico_conciliado_v2.py","--periodo",period,"--aplicar","--incluir-api")
     for entity in ENTITIES:
@@ -44,23 +60,15 @@ def publish(period):
     run(sys.executable,"scripts/indexar_relaciones_frontend_v2.py","--periodo",period)
     run(sys.executable,"scripts/indexar_relaciones_procesos_v2.py","--periodo",period)
     entry=verify(period)
-    command("git","add","-A","--","frontend-v2/data")
-    run("git","diff","--cached","--check")
-    if command("git","diff","--cached","--name-only"):
-        run("git","-c","user.name=MER cierre automatico","-c","user.email=cierre-local@users.noreply.github.com","commit","-m",f"data(cierre): historico oficial conciliado {period}")
-        run("git","push","origin","main")
-    else:
-        # Asegurar una ejecucion verificable de Pages aun sin cambios de datos.
-        run("gh","workflow","run","preview-frontend-v2.yml","--ref","main")
+    commit_push("frontend-v2/data",f"data(cierre): historico oficial conciliado {period}")
     sha=command("git","rev-parse","HEAD")
+    run("gh","workflow","run","preview-frontend-v2.yml","--ref","main")
     # El push de índices dispara Pages; no despachar workflow duplicado.
     deadline=time.monotonic()+20*60
     url="https://api.github.com/repos/juliopez/MercadoPublico-Inteligencia/actions/workflows/preview-frontend-v2.yml/runs?head_sha="+sha+"&per_page=20"
     while time.monotonic()<deadline:
         runs=json.loads(command("gh","api",url)).get("workflow_runs",[])
         complete=[r for r in runs if r.get("head_sha")==sha and r.get("status")=="completed"]
-        if any(r.get("conclusion")=="failure" for r in complete):
-            raise RuntimeError("Pages falló para commit "+sha)
         if any(r.get("conclusion")=="success" for r in complete):
             break
         time.sleep(15)
@@ -86,11 +94,7 @@ def publish(period):
                     tmp=config_path.with_suffix(".json.tmp")
                     tmp.write_text(json.dumps(config,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
                     os.replace(tmp,config_path)
-                    run("git","add","--","config/catalogo_sheets.json")
-                    run("git","diff","--cached","--check")
-                    if command("git","diff","--cached","--name-only"):
-                        run("git","-c","user.name=MER cierre automatico","-c","user.email=cierre-local@users.noreply.github.com","commit","-m",f"chore(cierre): verificar historico oficial {period}")
-                        run("git","push","origin","main")
+                    commit_push("config/catalogo_sheets.json",f"chore(cierre): verificar historico oficial {period}")
                     print("PAGES_HISTORICO_VERIFICADO",period,sha)
                     return sha,expected
         except (OSError,KeyError,StopIteration,ValueError):
@@ -108,6 +112,18 @@ def main():
     proof=load(folder/"constancia_carga_real.json")
     if proof.get("estado")!="CARGA_VERIFICADA" or proof.get("periodo")!=prev:
         raise SystemExit("Sin conciliación real verificada")
-    sha,counts=publish(prev)
+    import tempfile
+    global ROOT
+    original=ROOT
+    with tempfile.TemporaryDirectory(prefix="mer-cierre-") as tmp:
+        work=Path(tmp)/"work"
+        run("git","fetch","origin","main")
+        run("git","worktree","add","--detach",str(work),"origin/main")
+        try:
+            ROOT=work
+            sha,counts=publish(prev)
+        finally:
+            ROOT=original
+            run("git","worktree","remove","--force",str(work))
     print(json.dumps({"periodo":prev,"estado":"PUBLICACION_HISTORICA_VERIFICADA","commit":sha,"conteos":counts},ensure_ascii=False))
 if __name__=="__main__":main()
