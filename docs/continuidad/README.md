@@ -1,3 +1,7 @@
+## Actualización 10/12/2026 — consolidación mensual
+
+[Incidente, evidencia y recuperación](INCIDENTE_CONSOLIDACION_MENSUAL_2026-12-10.md). Carga oficial noviembre verificada; divergencia Git bloqueó publicación 16:00. Histórico recuperado ddb23d5bae; Ubuntu sincronizado y publicación diaria recuperada 3f6eb1a731. Pendientes: verificación directa Pages, cierre administrativo, corrección preventiva y pruebas integrales. No repetir carga ni ETL. Primer rechazo de push sin log exacto; no certificar causa inmediata ni prevención implementada.
+
 # Actualización 08/12/2026 — disparador nocturno Ubuntu
 
 Disparo recuperado 22:44:58 tras hibernación, fallo conexión GitHub; solicitud manual aceptada 22:57:18. Corrección autorizada eb7dfc3, 7367a8d, pruebas 567e7fa (15/15 laboratorio). Cinco intentos GET, 30 s, timeout servicio 480 s; no repetir POST ambiguo. Pendiente instalación local y validación natural. [Incidente y reversión](../INSTALACION_DISPARADOR_API_GITHUB_UBUNTU.md#incidente-08122026--recuperación-tras-hibernación). No repetir jornada de hoy.
