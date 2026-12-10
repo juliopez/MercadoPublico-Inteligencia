@@ -1,3 +1,7 @@
+## Actualización posterior 10/12/2026 — prevención consolidación mensual
+
+Correcciones 7c94a9e, 843467b y ab5e8df publicadas e instaladas en Ubuntu (HEAD y origin/main confirmados por operador). Validación integral pendiente: laboratorio sin Git, sin evidencia reproducible de prueba concurrente exitosa. Pendientes OAuth, Pages y cierre administrativo. No repetir carga. Véase [incidente y actualización preventiva](INCIDENTE_CONSOLIDACION_MENSUAL_2026-12-10.md#actualización-posterior--corrección-preventiva-e-instalación-10122026). Esta actualización prevalece sobre estados anteriores.
+
 ## Actualización 10/12/2026 — consolidación mensual
 
 [Incidente, evidencia y recuperación](INCIDENTE_CONSOLIDACION_MENSUAL_2026-12-10.md). Carga oficial noviembre verificada; divergencia Git bloqueó publicación 16:00. Histórico recuperado ddb23d5bae; Ubuntu sincronizado y publicación diaria recuperada 3f6eb1a731. Pendientes: verificación directa Pages, cierre administrativo, corrección preventiva y pruebas integrales. No repetir carga ni ETL. Primer rechazo de push sin log exacto; no certificar causa inmediata ni prevención implementada.
