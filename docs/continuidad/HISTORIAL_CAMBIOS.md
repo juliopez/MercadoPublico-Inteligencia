@@ -1,3 +1,7 @@
+## Actualización 10/12/2026 — consolidación mensual
+
+[Incidente, evidencia y recuperación](INCIDENTE_CONSOLIDACION_MENSUAL_2026-12-10.md). Carga oficial noviembre verificada; divergencia Git bloqueó publicación 16:00. Histórico recuperado ddb23d5bae; Ubuntu sincronizado y publicación diaria recuperada 3f6eb1a731. Pendientes: verificación directa Pages, cierre administrativo, corrección preventiva y pruebas integrales. No repetir carga ni ETL. Primer rechazo de push sin log exacto; no certificar causa inmediata ni prevención implementada.
+
 # Historial de continuidad y decisiones
 
 ## 03/12/2026 — Pages: mitigación de desfase de derivados
