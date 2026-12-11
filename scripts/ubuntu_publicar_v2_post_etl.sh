@@ -76,4 +76,4 @@ fi
 git diff --cached --check
 git -c user.name="MER Ubuntu Publisher" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "data(v2): actualizar MER operativo $MES"
 git push origin main
-echo "CATALOGO_PUBLICO_ACTUALIZADO: GitHub Actions regenerará derivados a las 17:00 Santiago"
+echo "CATALOGO_PUBLICO_ACTUALIZADO: GitHub Actions regenerará derivados tras la publicación"
