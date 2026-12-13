@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "fecha_publicacion": "2026-12-12T06:09:05.921542+00:00",
+  "fecha_publicacion": "2026-12-13T13:37:52.725214+00:00",
   "fuente": "Extractos públicos MER v2 de Google Sheets privadas, exportados por período",
   "periodos": [
     {
@@ -4654,9 +4654,9 @@
       "periodo": "2026-12",
       "tipo": "operativo",
       "conteos": {
-        "procesos": 18978,
-        "ofertas": 7636,
-        "resultados": 1221,
+        "procesos": 20373,
+        "ofertas": 12975,
+        "resultados": 2074,
         "ordenescompra": 60128
       },
       "partes": {
@@ -4679,7 +4679,9 @@
           "data/partes/procesos/2026-12/0016.json",
           "data/partes/procesos/2026-12/0017.json",
           "data/partes/procesos/2026-12/0018.json",
-          "data/partes/procesos/2026-12/0019.json"
+          "data/partes/procesos/2026-12/0019.json",
+          "data/partes/procesos/2026-12/0020.json",
+          "data/partes/procesos/2026-12/0021.json"
         ],
         "ofertas": [
           "data/partes/ofertas/2026-12/0001.json",
@@ -4689,11 +4691,17 @@
           "data/partes/ofertas/2026-12/0005.json",
           "data/partes/ofertas/2026-12/0006.json",
           "data/partes/ofertas/2026-12/0007.json",
-          "data/partes/ofertas/2026-12/0008.json"
+          "data/partes/ofertas/2026-12/0008.json",
+          "data/partes/ofertas/2026-12/0009.json",
+          "data/partes/ofertas/2026-12/0010.json",
+          "data/partes/ofertas/2026-12/0011.json",
+          "data/partes/ofertas/2026-12/0012.json",
+          "data/partes/ofertas/2026-12/0013.json"
         ],
         "resultados": [
           "data/partes/resultados/2026-12/0001.json",
-          "data/partes/resultados/2026-12/0002.json"
+          "data/partes/resultados/2026-12/0002.json",
+          "data/partes/resultados/2026-12/0003.json"
         ],
         "ordenescompra": [
           "data/partes/ordenescompra/2026-12/0001.json",
@@ -4763,7 +4771,7 @@
   ],
   "ultima_exportacion": {
     "periodo": "2026-12",
-    "fecha_utc": "2026-12-12T06:09:05.921542+00:00",
+    "fecha_utc": "2026-12-13T13:37:52.725214+00:00",
     "fuente": "MER_OPERATIVO_V2"
   }
 }
