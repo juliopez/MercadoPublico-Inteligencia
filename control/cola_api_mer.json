@@ -245290,7 +245290,7 @@
       "completa": false
     },
     "2026-12-14": {
-      "pagina": 2,
+      "pagina": 43,
       "consultas": {
         "2885-404-COT26": {
           "estado": "EN_SEGUIMIENTO",
@@ -245377,11 +245377,2404 @@
           "intentos": 0
         },
         "574-360-COT26": {
-          "estado": "ERROR",
+          "estado": "EN_SEGUIMIENTO",
           "ultima_consulta": "2026-12-14",
-          "proxima_revision": "2026-12-14T23:16:10.634106-03:00",
-          "intentos": 1,
-          "error": "HTTP 429 x3"
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2929-728-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5517-630-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1219234-96-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1738-481-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2887-165-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "777304-3780-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "948-220-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4454-924-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2929-727-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1510-264-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3994-307-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3946-411-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5456-54-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3145-656-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1533460-153-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1738-480-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2929-726-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1533460-152-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2724-1187-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3994-308-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1238128-95-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2724-1186-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3678-554-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5456-53-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "869-6-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2387-501-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3740-259-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1056854-66-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1346279-102-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1013353-68-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1738-479-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1300026-21-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3494-591-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3838-278-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2929-725-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5178-6051-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2035-119-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5543-73-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5155-260-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2215-915-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2885-403-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5544-13-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3740-258-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2719-468-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "511505-692-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2215-914-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4111-402-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3921-534-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "696027-112-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1211839-675-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1230861-149-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2387-500-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4111-401-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1457281-130-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4179-331-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1968-694-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4291-2077-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2719-467-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-927-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3494-590-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "696713-140-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1013353-67-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2274-121-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4703-349-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1230861-148-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "931-143-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1142-243-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3731-204-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2035-102-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4111-400-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "696750-86-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3614-234-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3904-1173-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5194-745-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2081-160-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "578459-1080-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-926-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1088-143-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1057461-126-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1042-68-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2288-867-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-925-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3179-364-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1533460-151-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4179-330-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3904-1172-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-924-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "889473-2979-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3921-533-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3561-643-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4111-399-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4373-83-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "696750-84-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1457281-131-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-923-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2460-1208-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3602-148-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "578459-1079-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2450-1058-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "889473-2978-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1275930-85-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1422051-381-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3921-532-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2258-1117-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-922-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4314-408-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1346279-101-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1080251-30-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "801-79-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1533460-150-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1088-142-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3494-589-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1457281-133-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "578459-1078-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "354-139-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-921-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1298357-345-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1393495-1214-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2393-1729-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1057432-608-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "568658-1884-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3661-547-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1457281-132-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1057503-3199-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-920-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1410-499-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "793-36-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1224957-807-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2730-411-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "354-138-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4473-414-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1057503-3198-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1953-546-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1984-27-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1393495-1213-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1641-6274-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3179-363-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2291-1338-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1142-242-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-919-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1300-285-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3563-377-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4179-329-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1078113-28-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3661-546-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1126922-1230-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "578459-1077-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "449-401-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5350-676-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2395-1315-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1057503-3197-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2288-866-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1088-141-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2020-265-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4322-737-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1375757-208-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1447930-731-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "614795-31-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5148-244-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4044-831-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1413-685-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "578459-1076-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1375757-207-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1655-210-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4291-2076-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2177-131-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-918-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2291-1337-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1284047-58-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2422-866-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4473-413-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4803-223-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3019-917-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "993-87-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2430-308-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4322-736-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2288-865-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4066-610-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1641-6273-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3621-510-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2422-865-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5363-82-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3153-206-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2324-1433-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "619133-1483-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "578459-1075-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1298355-1416-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2291-1336-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3447-617-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2393-1728-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3885-427-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "578459-1074-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-917-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1098710-281-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5420-177-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5363-81-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1411-1788-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1519-30-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3904-1171-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3178-1184-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4019-517-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5585-82-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3497-582-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3179-362-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "765-64-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1373324-71-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2656-1519-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3986-480-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2701-957-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1613-52-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3299-344-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2450-1057-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2183-46-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "578459-1073-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2403-1114-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4291-2075-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1147293-239-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5148-243-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-916-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "617807-2970-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3447-616-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2020-264-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4473-412-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5740-258-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2291-1335-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3871-124-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3888-1348-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1057547-2745-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "691232-121-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1033-26-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2020-263-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1403-600-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3019-916-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2207-915-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3808-207-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2111-1504-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3179-361-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2591-2792-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "523522-25-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2448-247-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3703-588-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "875646-3128-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2291-1334-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1485217-214-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1516-465-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1057547-2744-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1051765-403-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "867990-1082-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1109692-317-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1456839-77-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1627-531-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2446-1260-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5196-875-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5517-629-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4316-79-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3309-472-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "612-277-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1305-14-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2460-1207-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2047-99-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5586-3629-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1157-235-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "425-507-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2177-130-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "568658-1882-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5178-6050-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2460-1206-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2035-118-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1402-464-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1411-1787-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "568658-1883-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1013353-66-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1298354-556-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2432-1094-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1403-597-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2776-1090-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1213002-475-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1057503-3196-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "759-461-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3789-447-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4291-2074-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1126920-242-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2020-262-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2036-491-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1403-599-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "918434-421-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "411-450-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "218-658-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3621-509-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3661-545-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "737-105-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2422-855-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2403-1113-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4113-571-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4322-735-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5844-12-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4247-802-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1036686-13-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5363-79-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4414-938-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1108338-222-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "603663-100-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1030-65-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4535-72-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2776-1089-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1577-257-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "993-85-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2663-490-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1410-498-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5586-3628-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "730566-95-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2591-2791-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1057503-3195-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1962-440-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2328-1545-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3876-277-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3796-812-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3661-544-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5363-80-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2674-1096-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1403-596-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5100-3-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1143-290-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2783-406-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5620-119-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4019-516-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4810-76-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1853-49-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4291-2073-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2432-1093-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5603-238-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1447928-69-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2020-261-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2773-505-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1516-464-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1411-1786-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1070620-4847-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1053139-225-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2665-561-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3765-403-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1375761-408-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1134432-815-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5586-3627-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2734-879-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "889473-2977-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "759-460-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3747-370-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1467-60-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3596-709-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1271357-117-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1519-29-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "730566-94-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2450-1056-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1736-965-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1641-6272-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1070620-4846-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1393093-458-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3661-543-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "587-274-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "699866-1325-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2905-790-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1075963-1464-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2446-1259-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4019-515-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2366-678-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "898-1380-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2376-912-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2324-1432-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3706-513-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1005-28-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1002772-3284-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "904-119-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "611669-93-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3565-499-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "756-188-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3820-1304-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1002772-3285-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "5740-257-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4644-178-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1035206-214-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1426104-110-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2708-827-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "759-459-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1057922-87-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4322-734-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4644-177-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1516-463-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1108338-221-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1437-916-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1968-693-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3289-68-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1058028-13-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3019-915-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4062-1056-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1516-462-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "3760-702-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "2783-405-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "1211932-15-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
+        },
+        "4322-733-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2026-12-14",
+          "proxima_revision": "2026-12-17",
+          "intentos": 0
         }
       },
       "completa": false,
