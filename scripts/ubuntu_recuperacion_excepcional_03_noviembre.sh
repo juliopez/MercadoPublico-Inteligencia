@@ -4,6 +4,11 @@
 set -Eeuo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
+ARCHIVO_LOCAL="$(dirname -- "$ROOT")/archivo-local"
+RECUP_DIR="$HOME/mercadopublico-recuperacion-licitaciones"
+if [[ -d "$ARCHIVO_LOCAL" ]]; then
+  RECUP_DIR="$ARCHIVO_LOCAL/mercadopublico-recuperacion-licitaciones"
+fi
 export TZ=America/Santiago
 export GOOGLE_APPLICATION_CREDENTIALS="${GOOGLE_APPLICATION_CREDENTIALS:-$HOME/.config/mercadopublico/servicio-google.json}"
 mkdir -p logs salida_operativa
@@ -18,7 +23,7 @@ set +a
 MES="$(date +%Y-%m)"
 [[ "$MES" == "2026-11" ]] || { echo "BLOQUEO: requiere MER operativo 2026-11"; exit 3; }
 FECHA=2026-11-03
-DIR="$HOME/mercadopublico-recuperacion-licitaciones/excepcional-$FECHA"
+DIR="$RECUP_DIR/excepcional-$FECHA"
 LOTE=200
 ANTERIOR=-1
 while true; do

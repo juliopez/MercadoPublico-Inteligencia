@@ -4,6 +4,11 @@
 set -Eeuo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
+ARCHIVO_LOCAL="$(dirname -- "$ROOT")/archivo-local"
+RECUP_DIR="$HOME/mercadopublico-recuperacion-licitaciones"
+if [[ -d "$ARCHIVO_LOCAL" ]]; then
+  RECUP_DIR="$ARCHIVO_LOCAL/mercadopublico-recuperacion-licitaciones"
+fi
 export TZ=America/Santiago
 export GOOGLE_APPLICATION_CREDENTIALS="${GOOGLE_APPLICATION_CREDENTIALS:-$HOME/.config/mercadopublico/servicio-google.json}"
 mkdir -p logs salida_operativa
@@ -19,7 +24,7 @@ MES="$(date +%Y-%m)"
 [[ "$MES" == "2026-11" ]] || { echo "BLOQUEO: ejecutar solo durante el mes operativo 2026-11"; exit 3; }
 for DIA in 01 07 08; do
   FECHA="2026-11-$DIA"
-  DIR="$HOME/mercadopublico-recuperacion-licitaciones/excepcional-$FECHA"
+  DIR="$RECUP_DIR/excepcional-$FECHA"
   echo "INICIO_DIA $FECHA $(date --iso-8601=seconds)"
   # Directorio separado para no alterar el checkpoint del cron diario.
   python3 scripts/recuperar_licitaciones_api.py \

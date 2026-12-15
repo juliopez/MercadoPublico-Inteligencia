@@ -19,6 +19,12 @@ COLS = ["codigo","nombre","estado","convocatoria","fecha_publicacion","fecha_cie
         "motivo_seleccion","url_detalle","fecha_sincronizacion","categoria","subcategoria","modalidad"]
 TRANSIENTES = {429, 500, 502, 503, 504}
 
+def directorio_recuperacion():
+    """Ruta operativa consolidada; conservar la anterior en instalaciones sin archivo-local."""
+    archivo_local = Path(__file__).resolve().parents[2] / "archivo-local"
+    base = archivo_local if archivo_local.is_dir() else Path.home()
+    return base / "mercadopublico-recuperacion-licitaciones"
+
 def valor(obj, key):
     x = (obj or {}).get(key)
     return "" if x is None else str(x).strip()
@@ -174,7 +180,7 @@ def main():
     p.add_argument("--refrescar-listados",action="store_true")
     p.add_argument("--refrescar-ultimo",action="store_true")
     p.add_argument("--solo-dia",action="store_true",help="Procesar todos los codigos del listado de --hasta")
-    p.add_argument("--directorio",default=str(Path.home()/"mercadopublico-recuperacion-licitaciones"/"masivo"))
+    p.add_argument("--directorio",default=str(directorio_recuperacion() / "masivo"))
     a=p.parse_args()
     if a.limite<0 or a.pausa<2:
         p.error("limite >= 0; pausa >= 2")

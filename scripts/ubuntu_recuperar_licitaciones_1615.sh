@@ -3,6 +3,11 @@
 set -Eeuo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
+ARCHIVO_LOCAL="$(dirname -- "$ROOT")/archivo-local"
+RECUP_DIR="$HOME/mercadopublico-recuperacion-licitaciones"
+if [[ -d "$ARCHIVO_LOCAL" ]]; then
+  RECUP_DIR="$ARCHIVO_LOCAL/mercadopublico-recuperacion-licitaciones"
+fi
 export TZ=America/Santiago
 export GOOGLE_APPLICATION_CREDENTIALS="${GOOGLE_APPLICATION_CREDENTIALS:-$HOME/.config/mercadopublico/servicio-google.json}"
 mkdir -p logs salida_operativa
@@ -19,8 +24,8 @@ HOY="$(date +%F)"
 DESDE="$HOY" # Solo listado de la fecha de ejecucion; publicaciones de cualquier mes
 # Lotes operativos para publicar progresivamente, sin cuota diaria total.
 LOTE=200
-CSV="$HOME/mercadopublico-recuperacion-licitaciones/masivo/todos_los_periodos.csv"
-INFORME="$HOME/mercadopublico-recuperacion-licitaciones/masivo/informe.json"
+CSV="$RECUP_DIR/masivo/todos_los_periodos.csv"
+INFORME="$RECUP_DIR/masivo/informe.json"
 ANTERIOR=-1
 while true; do
   echo "LOTE_LICITACIONES_API $(date --iso-8601=seconds) mes=$MES"
