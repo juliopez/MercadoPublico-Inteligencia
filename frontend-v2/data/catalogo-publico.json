@@ -1,16 +1,16 @@
 {
   "version": "2.0",
-  "fecha_publicacion": "2026-12-15T06:08:27.420082+00:00",
+  "fecha_publicacion": "2026-12-15T12:10:51.067208+00:00",
   "fuente": "Extractos públicos MER v2 de Google Sheets privadas, exportados por período",
   "periodos": [
     {
       "periodo": "2026-06",
       "tipo": "historico",
       "conteos": {
-        "procesos": 80913,
+        "procesos": 80914,
         "ofertas": 407923,
         "resultados": 63214,
-        "ordenescompra": 150667
+        "ordenescompra": 150674
       },
       "partes": {
         "procesos": [
@@ -737,10 +737,10 @@
       "periodo": "2026-07",
       "tipo": "historico",
       "conteos": {
-        "procesos": 81020,
+        "procesos": 81021,
         "ofertas": 437855,
         "resultados": 54526,
-        "ordenescompra": 151181
+        "ordenescompra": 151193
       },
       "partes": {
         "procesos": [
@@ -1490,10 +1490,10 @@
       "periodo": "2026-08",
       "tipo": "historico",
       "conteos": {
-        "procesos": 83988,
+        "procesos": 83989,
         "ofertas": 432111,
         "resultados": 65945,
-        "ordenescompra": 153831
+        "ordenescompra": 153844
       },
       "partes": {
         "procesos": [
@@ -2253,10 +2253,10 @@
       "periodo": "2026-09",
       "tipo": "historico",
       "conteos": {
-        "procesos": 79759,
+        "procesos": 79771,
         "ofertas": 398018,
         "resultados": 48637,
-        "ordenescompra": 149623
+        "ordenescompra": 149650
       },
       "partes": {
         "procesos": [
@@ -2957,10 +2957,10 @@
       "periodo": "2026-10",
       "tipo": "historico",
       "conteos": {
-        "procesos": 94260,
+        "procesos": 94287,
         "ofertas": 470841,
         "resultados": 56813,
-        "ordenescompra": 182154
+        "ordenescompra": 182270
       },
       "partes": {
         "procesos": [
@@ -3789,10 +3789,10 @@
       "periodo": "2026-11",
       "tipo": "historico",
       "conteos": {
-        "procesos": 106147,
+        "procesos": 106181,
         "ofertas": 484190,
         "resultados": 64228,
-        "ordenescompra": 187788
+        "ordenescompra": 188275
       },
       "partes": {
         "procesos": [
@@ -4646,7 +4646,8 @@
           "data/partes/ordenescompra/2026-11/0185.json",
           "data/partes/ordenescompra/2026-11/0186.json",
           "data/partes/ordenescompra/2026-11/0187.json",
-          "data/partes/ordenescompra/2026-11/0188.json"
+          "data/partes/ordenescompra/2026-11/0188.json",
+          "data/partes/ordenescompra/2026-11/0189.json"
         ]
       }
     },
@@ -4654,10 +4655,10 @@
       "periodo": "2026-12",
       "tipo": "operativo",
       "conteos": {
-        "procesos": 22058,
+        "procesos": 21345,
         "ofertas": 12975,
         "resultados": 2074,
-        "ordenescompra": 68759
+        "ordenescompra": 52601
       },
       "partes": {
         "procesos": [
@@ -4682,8 +4683,7 @@
           "data/partes/procesos/2026-12/0019.json",
           "data/partes/procesos/2026-12/0020.json",
           "data/partes/procesos/2026-12/0021.json",
-          "data/partes/procesos/2026-12/0022.json",
-          "data/partes/procesos/2026-12/0023.json"
+          "data/partes/procesos/2026-12/0022.json"
         ],
         "ofertas": [
           "data/partes/ofertas/2026-12/0001.json",
@@ -4758,30 +4758,14 @@
           "data/partes/ordenescompra/2026-12/0050.json",
           "data/partes/ordenescompra/2026-12/0051.json",
           "data/partes/ordenescompra/2026-12/0052.json",
-          "data/partes/ordenescompra/2026-12/0053.json",
-          "data/partes/ordenescompra/2026-12/0054.json",
-          "data/partes/ordenescompra/2026-12/0055.json",
-          "data/partes/ordenescompra/2026-12/0056.json",
-          "data/partes/ordenescompra/2026-12/0057.json",
-          "data/partes/ordenescompra/2026-12/0058.json",
-          "data/partes/ordenescompra/2026-12/0059.json",
-          "data/partes/ordenescompra/2026-12/0060.json",
-          "data/partes/ordenescompra/2026-12/0061.json",
-          "data/partes/ordenescompra/2026-12/0062.json",
-          "data/partes/ordenescompra/2026-12/0063.json",
-          "data/partes/ordenescompra/2026-12/0064.json",
-          "data/partes/ordenescompra/2026-12/0065.json",
-          "data/partes/ordenescompra/2026-12/0066.json",
-          "data/partes/ordenescompra/2026-12/0067.json",
-          "data/partes/ordenescompra/2026-12/0068.json",
-          "data/partes/ordenescompra/2026-12/0069.json"
+          "data/partes/ordenescompra/2026-12/0053.json"
         ]
       }
     }
   ],
   "ultima_exportacion": {
-    "periodo": "2026-12",
-    "fecha_utc": "2026-12-15T06:08:27.420082+00:00",
+    "periodo": "2026-11",
+    "fecha_utc": "2026-12-15T12:10:51.067208+00:00",
     "fuente": "MER_OPERATIVO_V2"
   }
 }
