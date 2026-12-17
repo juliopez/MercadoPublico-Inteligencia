@@ -1,3 +1,9 @@
+## 17/12/2026 — interrupción durante respaldo y prevención
+
+Cron 09:00:22; plan 503 Procesos y 17.269 OrdenesCompra. Respaldo diciembre verificado 09:01:54. Operador informa apagado/suspensión 09:03; PID 104904 activo seis horas, respaldo junio .zip.tmp abierto y ambos locks. Secuencia indica interrupción antes de traslados. TERM autorizado, ausencia de procesos y BLOQUEO_LIBERADO comprobados por operador. No repetir hoy. Causa exacta de red no demostrada.
+
+Corrección 3f1072f0: solo motor P7, timeout HTTP conexión 15 s/lectura 120 s, alarma 600 s por respaldo, aborto antes de traslados si plazo agotado o límite 14:00. Conserva reintentos existentes; no reintenta escrituras ambiguas. Runtime aislado hace pull ff-only antes del motor; próxima ejecución debe acreditar compatibilidad gspread y recuperación. Sin cambios en otros procesos. No afirmar prueba integral ni instalación local ya realizada. Pendiente recuperación de publicación si interrupción posterior a escrituras. Reversión: revertir commit de código previa autorización.
+
 # Conciliación cronológica matinal del MER — 09:00
 
 ## 26/11/2026 — validación autónoma 09:00 y corrección del supervisor
