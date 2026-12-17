@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "fecha_publicacion": "2026-12-17T20:59:01.569950+00:00",
+  "fecha_publicacion": "2026-12-17T23:41:32.643752+00:00",
   "fuente": "Extractos públicos MER v2 de Google Sheets privadas, exportados por período",
   "periodos": [
     {
@@ -4655,7 +4655,7 @@
       "periodo": "2026-12",
       "tipo": "operativo",
       "conteos": {
-        "procesos": 26382,
+        "procesos": 26537,
         "ofertas": 12992,
         "resultados": 2074,
         "ordenescompra": 92172
@@ -4810,7 +4810,7 @@
   ],
   "ultima_exportacion": {
     "periodo": "2026-12",
-    "fecha_utc": "2026-12-17T20:59:01.569950+00:00",
+    "fecha_utc": "2026-12-17T23:41:32.643752+00:00",
     "fuente": "MER_OPERATIVO_V2"
   }
 }
