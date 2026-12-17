@@ -37,6 +37,9 @@ def main():
  cred=Path(os.environ.get("GOOGLE_APPLICATION_CREDENTIALS",str(Path.home()/".config/mercadopublico/servicio-google.json")))
  if not cred.is_file():raise RuntimeError("Credencial Google no disponible")
  gc=gspread.authorize(Credentials.from_service_account_file(str(cred),scopes=["https://www.googleapis.com/auth/spreadsheets"]))
+ # Solo P7: limitar cada solicitud HTTP, sin reintentar escrituras ambiguas.
+ gc.http_client.set_timeout((15,120))
+
  mod=load_mod(); schema=mod.importar().SCHEMA
  # Limitar reintentos solo para esta conciliacion, sin alterar el ETL compartido.
  original_retry=mod.solicitud_con_reintentos
@@ -74,9 +77,26 @@ def main():
  books={mes:source}
  for dest in sorted(movements):
   books[dest]=gc.open_by_key(cat[dest]["id"])
- for name,book in books.items():
-  b=mod.respaldo_local(book,schema,name)
-  print("RESPALDO_VERIFICADO",name,b["archivo"],flush=True)
+ # El respaldo es exclusivamente lectura: un plazo agotado aborta antes de
+ # cualquier traslado. SIGALRM interrumpe también una espera de red.
+ import signal
+ def respaldo_timeout(signum,frame):
+  raise SystemExit("ERROR_RESPALDO_TIMEOUT: conciliacion abortada antes de traslados")
+ previous_handler=signal.signal(signal.SIGALRM,respaldo_timeout)
+ try:
+  for name,book in books.items():
+   if fuera_de_horario():
+    raise SystemExit("LIMITE_1400: conciliacion abortada antes de traslados")
+   signal.alarm(600)
+   try:
+    b=mod.respaldo_local(book,schema,name)
+   finally:
+    signal.alarm(0)
+   print("RESPALDO_VERIFICADO",name,b["archivo"],flush=True)
+ finally:
+  signal.signal(signal.SIGALRM,previous_handler)
+ if fuera_de_horario():
+  raise SystemExit("LIMITE_1400: conciliacion abortada antes de traslados")
  affected=[]
  parcial=False
  for dest,tables in sorted(movements.items()):
