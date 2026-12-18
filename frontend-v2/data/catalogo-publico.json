@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "fecha_publicacion": "2026-12-18T05:47:18.033208+00:00",
+  "fecha_publicacion": "2026-12-18T08:58:41.938894+00:00",
   "fuente": "Extractos públicos MER v2 de Google Sheets privadas, exportados por período",
   "periodos": [
     {
@@ -4655,8 +4655,8 @@
       "periodo": "2026-12",
       "tipo": "operativo",
       "conteos": {
-        "procesos": 27672,
-        "ofertas": 12995,
+        "procesos": 28472,
+        "ofertas": 13005,
         "resultados": 2074,
         "ordenescompra": 92172
       },
@@ -4689,7 +4689,8 @@
           "data/partes/procesos/2026-12/0025.json",
           "data/partes/procesos/2026-12/0026.json",
           "data/partes/procesos/2026-12/0027.json",
-          "data/partes/procesos/2026-12/0028.json"
+          "data/partes/procesos/2026-12/0028.json",
+          "data/partes/procesos/2026-12/0029.json"
         ],
         "ofertas": [
           "data/partes/ofertas/2026-12/0001.json",
@@ -4704,7 +4705,8 @@
           "data/partes/ofertas/2026-12/0010.json",
           "data/partes/ofertas/2026-12/0011.json",
           "data/partes/ofertas/2026-12/0012.json",
-          "data/partes/ofertas/2026-12/0013.json"
+          "data/partes/ofertas/2026-12/0013.json",
+          "data/partes/ofertas/2026-12/0014.json"
         ],
         "resultados": [
           "data/partes/resultados/2026-12/0001.json",
@@ -4811,7 +4813,7 @@
   ],
   "ultima_exportacion": {
     "periodo": "2026-12",
-    "fecha_utc": "2026-12-18T05:47:18.033208+00:00",
+    "fecha_utc": "2026-12-18T08:58:41.938894+00:00",
     "fuente": "MER_OPERATIVO_V2"
   }
 }
