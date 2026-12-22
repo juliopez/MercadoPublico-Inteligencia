@@ -4,9 +4,9 @@
   "entidad": "ordenescompra",
   "campo_actor": "proveedor",
   "campo_monto": "monto_total_oc_clp",
-  "registros": 182645,
-  "registros_identificados": 182645,
-  "actores": 25520,
+  "registros": 182684,
+  "registros_identificados": 182684,
+  "actores": 25526,
   "archivos": 256,
   "nota": "Cifras descriptivas por entidad/mes; registros y montos no equivalen a operaciones únicas ni adjudicaciones verificadas."
 }
