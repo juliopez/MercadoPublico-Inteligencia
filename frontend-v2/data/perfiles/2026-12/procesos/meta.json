@@ -4,9 +4,9 @@
   "entidad": "procesos",
   "campo_actor": "organismo_comprador",
   "campo_monto": "monto_disponible_clp",
-  "registros": 30420,
-  "registros_identificados": 30420,
-  "actores": 1656,
+  "registros": 32560,
+  "registros_identificados": 32560,
+  "actores": 1676,
   "archivos": 256,
   "nota": "Cifras descriptivas por entidad/mes; registros y montos no equivalen a operaciones únicas ni adjudicaciones verificadas."
 }
