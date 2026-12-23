@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "fecha_publicacion": "2026-12-23T12:12:27.712064+00:00",
+  "fecha_publicacion": "2026-12-23T19:06:27.668640+00:00",
   "fuente": "Extractos públicos MER v2 de Google Sheets privadas, exportados por período",
   "periodos": [
     {
@@ -4660,7 +4660,7 @@
         "procesos": 34827,
         "ofertas": 13070,
         "resultados": 2074,
-        "ordenescompra": 95549
+        "ordenescompra": 122289
       },
       "partes": {
         "procesos": [
@@ -4817,14 +4817,41 @@
           "data/partes/ordenescompra/2026-12/0093.json",
           "data/partes/ordenescompra/2026-12/0094.json",
           "data/partes/ordenescompra/2026-12/0095.json",
-          "data/partes/ordenescompra/2026-12/0096.json"
+          "data/partes/ordenescompra/2026-12/0096.json",
+          "data/partes/ordenescompra/2026-12/0097.json",
+          "data/partes/ordenescompra/2026-12/0098.json",
+          "data/partes/ordenescompra/2026-12/0099.json",
+          "data/partes/ordenescompra/2026-12/0100.json",
+          "data/partes/ordenescompra/2026-12/0101.json",
+          "data/partes/ordenescompra/2026-12/0102.json",
+          "data/partes/ordenescompra/2026-12/0103.json",
+          "data/partes/ordenescompra/2026-12/0104.json",
+          "data/partes/ordenescompra/2026-12/0105.json",
+          "data/partes/ordenescompra/2026-12/0106.json",
+          "data/partes/ordenescompra/2026-12/0107.json",
+          "data/partes/ordenescompra/2026-12/0108.json",
+          "data/partes/ordenescompra/2026-12/0109.json",
+          "data/partes/ordenescompra/2026-12/0110.json",
+          "data/partes/ordenescompra/2026-12/0111.json",
+          "data/partes/ordenescompra/2026-12/0112.json",
+          "data/partes/ordenescompra/2026-12/0113.json",
+          "data/partes/ordenescompra/2026-12/0114.json",
+          "data/partes/ordenescompra/2026-12/0115.json",
+          "data/partes/ordenescompra/2026-12/0116.json",
+          "data/partes/ordenescompra/2026-12/0117.json",
+          "data/partes/ordenescompra/2026-12/0118.json",
+          "data/partes/ordenescompra/2026-12/0119.json",
+          "data/partes/ordenescompra/2026-12/0120.json",
+          "data/partes/ordenescompra/2026-12/0121.json",
+          "data/partes/ordenescompra/2026-12/0122.json",
+          "data/partes/ordenescompra/2026-12/0123.json"
         ]
       }
     }
   ],
   "ultima_exportacion": {
-    "periodo": "2026-11",
-    "fecha_utc": "2026-12-23T12:12:27.712064+00:00",
+    "periodo": "2026-12",
+    "fecha_utc": "2026-12-23T19:06:27.668640+00:00",
     "fuente": "MER_OPERATIVO_V2"
   }
 }
