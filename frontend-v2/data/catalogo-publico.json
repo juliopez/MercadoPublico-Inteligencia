@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "fecha_publicacion": "2026-12-26T07:14:29.519344+00:00",
+  "fecha_publicacion": "2026-12-27T04:02:25.812857+00:00",
   "fuente": "Extractos públicos MER v2 de Google Sheets privadas, exportados por período",
   "periodos": [
     {
@@ -4854,7 +4854,7 @@
   ],
   "ultima_exportacion": {
     "periodo": "2026-12",
-    "fecha_utc": "2026-12-26T07:14:29.519344+00:00",
+    "fecha_utc": "2026-12-27T04:02:25.812857+00:00",
     "fuente": "MER_OPERATIVO_V2"
   }
 }
