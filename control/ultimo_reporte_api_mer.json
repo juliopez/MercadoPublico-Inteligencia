@@ -1,13 +1,13 @@
 {
-  "id_ejecucion": "gha-52182779256-1-4",
+  "id_ejecucion": "gha-52422168653-1-1",
   "periodo": "2026-12",
-  "fecha": "2026-12-27",
-  "consultados": 0,
-  "procesos": 0,
-  "ofertas": 0,
+  "fecha": "2026-12-28",
+  "consultados": 400,
+  "procesos": 400,
+  "ofertas": 1,
   "resultados": 0,
   "errores": 0,
   "pagina": 1,
-  "fecha_objetivo": "2026-12-01",
+  "fecha_objetivo": "2026-12-28",
   "jornada_completa": false
 }
