@@ -2,11 +2,11 @@
   "version": 3,
   "periodo": "2026-12",
   "entidad": "procesos",
-  "conteo": 39591,
+  "conteo": 39820,
   "fragmentos": 40,
   "tipo": "prefijo_palabra_agrupado",
   "longitud_prefijo": 3,
-  "particiones": 5189,
+  "particiones": 5193,
   "grupos": 834,
   "formato": "referencias_fragmento_fila",
   "campos": [
