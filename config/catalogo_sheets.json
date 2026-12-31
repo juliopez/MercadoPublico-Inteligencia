@@ -51,6 +51,12 @@
       "id": "1XGpcRXdVcELHlVxKPxz9rLyIg0vPTo-L1maOf3soruw",
       "estado": "preparado_vacio_para_2026-12",
       "filas": 0
+    },
+    "2027-01": {
+      "tipo": "operativo",
+      "id": "1P5WyPaqPXB1hgddmkED8Y4JuJCpIjmT_D0Xqzrl-sIY",
+      "estado": "preparado_vacio_para_2027-01",
+      "filas": 0
     }
   },
   "excluidos": {
