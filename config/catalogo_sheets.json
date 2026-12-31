@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-31",
   "arquitectura": "Google Sheets por período MER v2; ZIP diarios en mes operativo y Compra Ágil por flujo independiente",
   "carpetas": {
     "raiz": "1R5SDUh5n7XWxMYWWCRyIYqByMrAoPJ-H",
@@ -47,9 +47,9 @@
       "filas": 0
     },
     "2026-12": {
-      "tipo": "operativo",
+      "tipo": "historico",
       "id": "1XGpcRXdVcELHlVxKPxz9rLyIg0vPTo-L1maOf3soruw",
-      "estado": "preparado_vacio_para_2026-12",
+      "estado": "cierre_operativo_pendiente_conciliacion_oficial",
       "filas": 0
     },
     "2027-01": {
