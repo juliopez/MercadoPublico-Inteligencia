@@ -3066,6 +3066,10 @@
     "2026-12": {
       "pagina": 1,
       "consultas": {}
+    },
+    "2027-01": {
+      "pagina": 1,
+      "consultas": {}
     }
   },
   "jornadas_actions": {
@@ -364849,6 +364853,37 @@
       },
       "completa": true,
       "fecha_cursor": "2026-12-30"
+    },
+    "2027-01-01": {
+      "pagina": 1,
+      "consultas": {
+        "1692-710-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2027-01-02",
+          "proxima_revision": "2027-01-05",
+          "intentos": 0
+        },
+        "1692-711-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2027-01-02",
+          "proxima_revision": "2027-01-05",
+          "intentos": 0
+        },
+        "1692-709-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2027-01-02",
+          "proxima_revision": "2027-01-05",
+          "intentos": 0
+        },
+        "1692-708-COT26": {
+          "estado": "EN_SEGUIMIENTO",
+          "ultima_consulta": "2027-01-02",
+          "proxima_revision": "2027-01-05",
+          "intentos": 0
+        }
+      },
+      "completa": true,
+      "fecha_cursor": "2027-01-01"
     }
   }
 }
